@@ -1,47 +1,28 @@
 # Working with AI
 
-**A Visual Guide to Doing Better Work with Artificial Intelligence**
-
+**A Visual Guide to Doing Better Work with Artificial Intelligence**  
 **Think Better. Work Smarter. Stay Responsible.**
 
-Author: Ankit Rathi
-
-Working with AI is a global, open-access learning project that helps people across professions develop the knowledge, practical skills and judgement needed to work effectively, efficiently and responsibly with AI.
+A global, open-access learning project by Ankit Rathi.
 
 ## Start here
+- [Project guide](PROJECT.md) — purpose, audience, scope, products, editorial standards, responsible AI, visual system, workflow and decisions.
+- [Research and opportunity architecture](RESEARCH.md) — Pass 02 findings, task taxonomy, AI opportunity map, suitability framework, examples and sources.
 
-- [Product charter](docs/product-charter.md)
-- [Roadmap](docs/roadmap.md)
-- [Decision register](docs/decision-register.md)
-- [Editorial and evidence standards](governance/editorial-and-evidence.md)
-- [Responsible AI principles](governance/responsible-ai.md)
-- [Curriculum workspace](curriculum/README.md)
-- [Research workspace](research/README.md)
-- [Workbook](workbook/README.md)
-- [Field Notes](field-notes/README.md)
-- [AI Work Transformation Library](transformation-library/README.md)
-- [Visual system](design/visual-system.md)
-- [Production workflow](production/workflow.md)
-- [Contributing](CONTRIBUTING.md)
+## Core principle
+**Better human capability through better AI collaboration.** AI is not the objective; better human and organisational outcomes are.
 
-## Product principle
+## Product priorities
+1. Working with AI — Visual Workbook.
+2. Working with AI — Field Notes.
+3. AI Work Transformation Library.
 
-**Better human capability through better AI collaboration.**
+The nine-part learning progression is still a hypothesis to validate, not a fixed approved structure.
 
-AI is not the objective. Better human and organisational outcomes are.
+## Working method
+Research → learning outcomes → curriculum → topic blueprint → expert/beginner review → artwork → visual audit → validation → publication.
 
-## Product ecosystem
-
-1. **Working with AI — Visual Workbook:** the stable, structured learning experience.
-2. **Working with AI — Field Notes:** dated coverage of evolving capabilities, applications, risks and experiments.
-3. **AI Work Transformation Library:** documented examples of how tasks and workflows are changing.
-
-The workbook is the first priority. The nine-part curriculum is a hypothesis to validate, not an approved fixed structure.
-
-## Project status
-
-This repository is the initial project foundation. Product and governance baselines are documented; research, curriculum architecture and content development will proceed through reviewed, sequential passes.
+The repository is intentionally kept small. Keep durable project guidance in PROJECT.md and research/curriculum evidence in RESEARCH.md. Add separate files only when a distinct artefact genuinely needs independent maintenance.
 
 ## Licence
-
-The repository is public, but no content reuse licence has yet been selected. Public visibility does not by itself grant permission to reuse project content.
+The repository is public, but no content reuse licence has been selected. Public visibility does not itself grant permission to reuse project content.

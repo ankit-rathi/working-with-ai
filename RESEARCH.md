@@ -283,3 +283,405 @@ This nine-theme progression is a candidate architecture derived from this pass, 
 ---
 
 **Pass 02 conclusion:** The strongest foundation for Working with AI is a task-centred, globally inclusive learning architecture. It should teach people to recognise work tasks, evaluate AI suitability, choose an appropriate collaboration mode, preserve human judgement, verify outcomes and account for local constraints. The next pass should turn these findings into measurable learner capabilities and a dependency-aware curriculum map—without locking the number of parts in advance.
+
+
+# Pass 03 — Learner Capability Architecture and Curriculum Blueprint
+
+**Status:** Completed curriculum architecture; recommended structure is provisional pending learner pilot.  
+**Design basis:** Pass 02 workplace-task research, the project charter, and first-principles visual-learning practices adapted from *From Data To Decisions — Data & AI Visual Handbook*.  
+**Decision boundary:** This pass recommends a learning architecture. It does not approve a final number of published parts, page count, release schedule or formal content licence.
+
+## 14. Executive decisions
+
+1. **Organise learning around transferable capabilities, not AI tools or job titles.** Occupational examples should make a capability concrete, while the capability itself remains useful across professions.
+2. **Use a dependency-aware progression.** Learners first build a sound mental model of AI and work, then select tasks, communicate effectively, collaborate, design workflows, verify outcomes, act responsibly and improve.
+3. **Teach responsible practice throughout, not only in a late safety chapter.** Privacy, permission, verification, human accountability and appropriate non-use are decision checks in every practical activity. A dedicated module consolidates them.
+4. **Teach verification before learners are encouraged to scale or automate.** A learner must be able to check an output and handle failure before building repeatable workflows around it.
+5. **Separate collaboration skills from workflow/automation design.** Producing a useful one-off result is not the same as designing a reliable process.
+6. **Treat the nine themes from Pass 02 as useful research clusters, not nine book parts.** Two clusters overlap in practical teaching, while verification and responsibility are too important to be deferred until late in the learning journey.
+7. **Recommend an eight-module curriculum architecture for blueprinting and pilot testing.** This is a learning architecture, not a final publishing split. Modules may later become parts, sections, chapters or grouped releases.
+8. **Assess demonstrated capability, not prompt memorisation or tool familiarity.** Learners should show that they can choose, collaborate, verify, explain and improve a real task.
+9. **Build a small number of reusable teaching patterns.** Each topic should have a clear learner outcome, prerequisite, conceptual explanation, worked example, practice, verification and takeaway. Do not force identical page counts or decorative templates on every topic.
+
+## 15. What successful learning looks like
+
+At the end of the core workbook, a learner should be able to take a familiar task from their own work or learning and:
+
+- describe the outcome they need, rather than simply ask for an AI prompt;
+- break the work into meaningful steps and identify where context or human judgement matters;
+- explain, at a practical level, what an AI system is doing and where it may fail;
+- decide whether AI is appropriate, and select assist, augment, bounded automation or non-use;
+- provide relevant, permitted context and communicate requirements clearly;
+- collaborate iteratively without surrendering ownership of the task;
+- check claims, calculations, sources, completeness, code or other outputs using suitable evidence;
+- recognise uncertainty, bias, privacy, security, rights and other material risks;
+- retain human approval and escalation for consequential or uncertain work;
+- compare the AI-supported approach with a baseline and decide whether it genuinely improved the outcome.
+
+A learner is **not** required to become a machine-learning engineer, master every AI product, write elaborate prompts, automate every task or accept AI output as authoritative.
+
+## 16. Learner capability framework
+
+The framework contains 12 capabilities. IDs are stable references for future topic blueprints and assessments; they are not intended as visible page labels unless a later design decision finds them useful.
+
+| ID | Capability | Learner can… | Evidence of capability |
+|---|---|---|---|
+| C01 | Understand AI in context | Explain in plain language what an AI system is being used to do; distinguish model, tool, data, workflow and human role at an appropriate level. | Explains a familiar AI interaction and identifies at least one limitation without relying on jargon. |
+| C02 | Understand the work | Describe a task, intended outcome, inputs, users, constraints, steps and consequences. | Produces a task map that distinguishes the task from the wider job and identifies where context or physical/social work remains. |
+| C03 | Select suitable opportunities | Compare AI use with a non-AI alternative; choose assist, augment, bounded automation or non-use. | Gives a reasoned suitability decision, identifies a critical risk and explains the chosen collaboration mode. |
+| C04 | Specify and communicate | State goal, audience, context, constraints, format, examples and quality criteria; clarify and refine ambiguous instructions. | Produces a usable task brief and improves it based on the first result. |
+| C05 | Work with information and evidence | Find, provide, organise and transform information while considering relevance, freshness, provenance, permission and uncertainty. | Uses appropriate sources or permitted inputs and distinguishes evidence from generated explanation. |
+| C06 | Collaborate and create | Use AI to explore, draft, explain, translate, analyse, code or create; direct iteration and retain ownership. | Produces a fit-for-purpose result through a documented cycle of human direction, AI contribution and human revision. |
+| C07 | Design workflows | Break a process into steps; define handoffs, inputs, outputs, controls, exception routes and human checkpoints. | Maps a workflow and explains how it behaves when an input is missing, an output is wrong or a tool is unavailable. |
+| C08 | Verify and reason | Check factual claims, calculations, citations, reasoning, code, media and completeness using methods proportionate to risk. | Demonstrates independent checks, detects planted errors and records unresolved uncertainty. |
+| C09 | Exercise domain judgement | Apply professional or situational knowledge; recognise exceptions and the need for qualified review. | Explains what cannot be delegated and when to escalate or stop. |
+| C10 | Practise responsibly | Protect data, privacy, security, fairness, rights, transparency, consent and accountability; identify inappropriate use. | Makes a safe-use decision for a scenario and explains the safeguards or non-use route. |
+| C11 | Measure outcomes | Compare task quality, time, effort, correction, error and user impact with a baseline. | Evaluates a small experiment without assuming that faster means better. |
+| C12 | Adapt and keep learning | Reassess capabilities, policies and workflows; transfer learning to a new task and update practice. | Applies the framework to an unfamiliar scenario and records what needs rechecking. |
+
+### Capability groupings
+
+- **Orient:** C01 Understand AI in context; C02 Understand the work.
+- **Choose:** C03 Select suitable opportunities; C09 Exercise domain judgement.
+- **Collaborate:** C04 Specify and communicate; C05 Work with information and evidence; C06 Collaborate and create.
+- **Operationalise:** C07 Design workflows.
+- **Assure:** C08 Verify and reason; C10 Practise responsibly.
+- **Improve:** C11 Measure outcomes; C12 Adapt and keep learning.
+
+These are groupings for navigation, not a claim that capabilities are isolated. In real work, several operate together.
+
+## 17. Proficiency levels and progression
+
+Use three practical levels across the workbook. Avoid false precision such as claiming that a learner is 73% AI proficient.
+
+### Level 1 — Informed user
+
+The learner can:
+- explain basic AI concepts in plain language;
+- recognise that generated output can be wrong or incomplete;
+- identify a simple, low-risk task where AI may help;
+- give a clear instruction with basic context;
+- perform a simple check and avoid sharing information they are not permitted to share;
+- recognise when to stop and ask a person.
+
+### Level 2 — Capable collaborator
+
+The learner can:
+- map a multi-step task and compare AI and non-AI approaches;
+- choose an appropriate collaboration mode and justify the choice;
+- supply relevant context, constraints and quality criteria;
+- iterate, challenge and improve results;
+- verify important output using independent evidence or tests;
+- preserve human approval, manage exceptions and explain material risks;
+- evaluate whether the collaboration improved the task.
+
+### Level 3 — Workflow improver
+
+The learner can:
+- design a repeatable workflow with bounded AI steps;
+- define quality checks, human checkpoints, permissions, monitoring and recovery routes;
+- evaluate failure modes and suitability for automation;
+- measure outcomes against a baseline across more than one representative case;
+- adapt the workflow to a new context without assuming the same tool or result will transfer;
+- explain the workflow to others and support responsible adoption.
+
+**Important boundary:** Level 3 does not mean unrestricted autonomy or authority to deploy systems in regulated, safety-critical or high-impact settings. Organisational approval, specialist expertise and controls may still be required.
+
+## 18. Prerequisite and dependency architecture
+
+A curriculum should make dependencies visible so that a beginner is not asked to perform an advanced activity before learning the concepts needed to do it safely.
+
+### Core dependency sequence
+
+1. **C01 + C02 — Understand AI and the work.** Without a basic mental model and task definition, learners cannot judge suitability.
+2. **C03 + C09 — Select the task and retain domain judgement.** Learners must know why AI is being used and where human expertise remains essential.
+3. **C04 + C05 — Communicate and provide appropriate context.** Useful collaboration depends on clear requirements and suitable information.
+4. **C06 — Collaborate iteratively.** Learners apply the brief, information and chosen mode to produce or improve work.
+5. **C08 + C10 — Verify and practise responsibly.** These are introduced from the beginning and become more demanding as tasks become more consequential.
+6. **C07 — Design workflows.** Repeatability and bounded automation require task understanding, specification, collaboration, verification and controls.
+7. **C11 + C12 — Measure and adapt.** Improvement requires a baseline, evidence and the ability to transfer learning.
+
+### Dependency map (conceptual)
+
+```text
+Understand AI (C01) ─┐
+                      ├─> Select task and mode (C03)
+Understand work (C02) ┘          │
+                                 ├─> Domain judgement (C09)
+                                 │
+                Specify (C04) + Context/evidence (C05)
+                                 │
+                         Collaborate (C06)
+                                 │
+                   Verify (C08) + Responsibility (C10)
+                                 │
+                      Design workflow (C07)
+                                 │
+                   Measure (C11) → Adapt (C12)
+```
+
+The diagram is a learning dependency, not a rigid one-way process. In practice, verification and responsible-use checks begin at the first task and recur at every stage. C09 also informs task selection, collaboration and escalation.
+
+### Prerequisite rules for authors
+
+- Do not teach automation before learners understand task boundaries, output checks and exception handling.
+- Do not teach prompting as a standalone magic skill; it depends on task definition, audience, context and quality criteria.
+- Do not teach research/summarisation without source quality, freshness, provenance and verification.
+- Do not teach AI-generated analysis without data quality, assumptions, uncertainty and independent checks.
+- Do not teach AI-supported decisions as though organising options is the same as making an accountable decision.
+- Do not teach tool use without permission, privacy, security and appropriate non-use.
+- Do not make a learner's success depend on a paid tool, a specific vendor interface or advanced technical knowledge.
+
+## 19. Recommended curriculum architecture
+
+### Recommendation: eight learning modules
+
+This eight-module architecture is the best current balance between conceptual clarity, beginner progression and practical application. It is recommended for topic blueprinting and pilot testing, not yet approved as eight published parts.
+
+| Module | Working title | Main learner question | Primary capabilities |
+|---|---|---|---|
+| M1 | Understand AI and Human Work | What is AI doing, and how does it relate to the work I do? | C01, C02 |
+| M2 | Recognise the Right Opportunities | Which tasks should I use AI for, and when should I not? | C02, C03, C09, C10 |
+| M3 | Communicate and Provide Context | How do I explain what I need and give AI the right information? | C04, C05, C10 |
+| M4 | Collaborate with AI | How can I use AI to understand, find, create, analyse and solve? | C04, C05, C06, C08, C10 |
+| M5 | Build Reliable Workflows | How do I turn a useful one-off interaction into a controlled repeatable process? | C03, C06, C07, C08, C09, C10 |
+| M6 | Verify, Think and Decide | How do I know whether an AI-supported result is good enough, and who decides? | C08, C09, C10, C11 |
+| M7 | Work Responsibly | How do I protect people, information, rights and trust in real situations? | C03, C07, C08, C09, C10 |
+| M8 | Adapt, Measure and Improve | How do I learn, evaluate impact and adapt as AI changes? | C07, C08, C10, C11, C12 |
+
+C10 is deliberately present throughout. M7 gives responsible practice focused treatment, but must not be the first time learners encounter it. Likewise, verification begins in M1/M2 and is practised in every module; M6 develops it as a coherent capability.
+
+### Why not retain nine modules unchanged?
+
+The original nine themes were:
+1. Understand work and AI.
+2. Recognise opportunities.
+3. Communicate effectively.
+4. Work with information.
+5. Create and solve problems.
+6. Build workflows.
+7. Verify and decide.
+8. Work responsibly.
+9. Adapt at work.
+
+They are strong subject clusters, but not necessarily the best learner-facing units.
+
+- **Work with information** and **Create and solve problems** are distinct task families but share the same practical collaboration loop: define, provide context, generate/transform, iterate and verify. They are better taught as connected strands inside a broader collaboration module, with separate topics where depth warrants.
+- **Verify and decide** should remain a distinct learning focus because verification and human judgement are central capabilities, not a footnote.
+- **Work responsibly** should have a dedicated module, but its principles must recur in all other modules.
+- **Adapt at work** should include outcome measurement and transfer, not just discussion of future trends.
+- **Understand work and AI** should teach both the learner's task and a usable mental model of AI, without drifting into deep technical theory.
+
+Eight modules therefore reduce artificial separation without sacrificing coverage. A pilot may show that a module needs splitting or that two can be combined; the final number of publication parts should follow that evidence.
+
+## 20. Curriculum coverage and traceability
+
+| Capability | M1 | M2 | M3 | M4 | M5 | M6 | M7 | M8 |
+|---|---|---|---|---|---|---|---|---|
+| C01 Understand AI | Primary | Reinforce |  | Reinforce |  |  |  | Update |
+| C02 Understand work | Primary | Primary | Reinforce | Apply | Apply | Apply | Apply | Apply |
+| C03 Select opportunities |  | Primary | Reinforce | Apply | Primary | Apply | Primary | Apply |
+| C04 Communicate/specify |  |  | Primary | Primary | Apply | Apply |  | Apply |
+| C05 Information/evidence |  |  | Primary | Primary | Apply | Primary | Apply | Apply |
+| C06 Collaborate/create |  |  | Apply | Primary | Primary | Apply |  | Apply |
+| C07 Workflows |  |  |  | Introduce | Primary | Apply | Apply | Primary |
+| C08 Verify/reason | Introduce | Apply | Apply | Primary | Primary | Primary | Apply | Apply |
+| C09 Domain judgement | Introduce | Primary | Apply | Apply | Primary | Primary | Primary | Apply |
+| C10 Responsible practice | Introduce | Primary | Primary | Primary | Primary | Primary | Primary | Primary |
+| C11 Measure outcomes |  | Introduce |  | Introduce | Apply | Primary |  | Primary |
+| C12 Adapt/learn | Introduce |  |  | Apply | Apply | Apply | Apply | Primary |
+
+**Primary** = explicitly taught and assessed. **Apply** = used in practice. **Introduce** = initial orientation. **Reinforce** = revisited. Blank cells do not mean the capability is irrelevant to the module; they indicate it is not a planned focus there.
+
+Coverage rule: every capability must have at least one explicit learning outcome, one guided practice activity and one assessment opportunity. Cross-cutting capabilities C08, C09 and C10 must be assessed in more than one context.
+
+## 21. Teaching and assessment design
+
+### Reusable learning unit
+
+A topic blueprint should normally specify:
+
+1. **Learner need:** the work problem or misunderstanding that makes the topic worth learning.
+2. **Learning outcome:** an observable action the learner can demonstrate.
+3. **Prerequisites:** what the learner must already understand; link to earlier topics.
+4. **Core idea:** one principal concept explained from first principles.
+5. **Visual model:** a diagram, sequence, comparison, decision path or worked representation that teaches the relationship—not just decorates the page.
+6. **Worked example:** a realistic, globally understandable scenario with enough context to follow the reasoning.
+7. **AI interaction:** where relevant, show the task brief, context, representative input, output and human revision. Do not present an unverified output as truth.
+8. **Check and failure case:** show how the approach can fail and how the learner detects or responds to it.
+9. **Responsible-use checkpoint:** permission, privacy, security, fairness, rights, consent or accountability as relevant.
+10. **Practice:** a small activity with a clear success criterion and a low-resource/non-paid route.
+11. **Assessment:** observable evidence that the learner can do the thing, not merely repeat a definition.
+12. **Takeaway and sources:** concise rule of thumb plus evidence for claims that need support.
+
+Not every topic needs twelve separate pages or panels. Combine components when doing so improves comprehension; split a complex concept when one page would become crowded. The blueprint is a completeness check, not a rigid visual template.
+
+### Assessment ladder
+
+- **Recall and explain:** define or explain a concept in plain language.
+- **Recognise and classify:** identify task types, risks, errors or collaboration modes in examples.
+- **Perform with guidance:** complete a bounded task using a scaffold or checklist.
+- **Perform independently:** complete a new but comparable task and justify decisions.
+- **Transfer:** apply the method to a different occupation, language, device or resource context.
+- **Reflect and improve:** compare results with a baseline and identify what should change.
+
+A strong workbook assessment uses more than quizzes. It combines short explanation, task classification, worked practice, error detection, workflow mapping and a final transfer challenge.
+
+### Capstone assessment
+
+**Design and evaluate one responsible AI-supported task from the learner's own context.**
+
+The learner:
+1. describes the task, intended outcome and baseline;
+2. maps inputs, steps, constraints, users and consequences;
+3. selects AI, a collaboration mode or non-use and explains why;
+4. prepares a task brief with permitted context and quality criteria;
+5. completes a bounded interaction or workflow;
+6. verifies the output using appropriate independent checks;
+7. identifies risks, human checkpoints and escalation conditions;
+8. compares quality, time, rework and errors with the baseline;
+9. decides whether to adopt, adapt, limit or reject the approach;
+10. explains what they would monitor or review later.
+
+A non-AI solution is a valid and sometimes best capstone outcome. The objective is better work, not maximum AI usage.
+
+### Simple assessment rubric
+
+| Dimension | Not yet demonstrated | Developing | Demonstrated |
+|---|---|---|---|
+| Task definition | Vague request; outcome unclear. | Task mostly clear; some constraints missing. | Clear outcome, inputs, users and constraints. |
+| Suitability | Uses AI by default or ignores risk. | Identifies benefits and some risks. | Justifies AI, mode or non-use against a non-AI alternative. |
+| Communication/context | Insufficient or inappropriate context. | Gives useful instructions but misses key criteria. | Provides relevant, permitted context and clear quality criteria. |
+| Collaboration | Accepts first output uncritically. | Iterates but changes are not well reasoned. | Directs iteration and retains ownership. |
+| Verification | Relies on plausibility or AI self-check. | Checks some important elements. | Uses independent, proportionate checks and records uncertainty. |
+| Responsibility | Misses material privacy, safety or fairness issue. | Identifies some safeguards. | Applies safeguards, human accountability and escalation/non-use. |
+| Outcome evaluation | Claims success without comparison. | Makes a partial comparison. | Uses a baseline and explains trade-offs and limitations. |
+
+Do not aggregate the rubric into a single score unless a later pilot establishes a valid purpose and method. A critical failure in safety, permission or verification should not be hidden by strength in presentation or speed.
+
+## 22. Visual pedagogy and production principles
+
+The following principles are adapted from the strengths of *From Data To Decisions — Data & AI Visual Handbook*. Reuse the teaching discipline, not its exact subject structure or visual template.
+
+### Principles to carry across
+
+- **First-principles teaching:** introduce the underlying idea before jargon, taxonomies or tool names.
+- **Dependency integrity:** each topic states what it assumes and where the learner can acquire that prerequisite.
+- **One principal idea per page:** a visual page should have one clear teaching purpose; complex concepts can be split into a sequence.
+- **Concepts build on concepts:** use a deliberate progression, not a collection of disconnected posters.
+- **Consistent depth:** comparable topics should offer comparable explanatory substance; simple topics should not be padded and complex ones should not be compressed.
+- **Text and visual complementarity:** the illustration should explain a relationship, mechanism, decision or contrast that prose alone would make harder to see.
+- **Worked examples:** use a consistent scenario through a topic where it improves understanding; vary occupational contexts across the workbook.
+- **Accuracy before artwork:** approve the conceptual blueprint and narration before image generation.
+- **Separate quality reviews:** subject-matter accuracy, beginner comprehension, visual teaching, legibility/accessibility and repository integration are distinct checks.
+- **No invented content:** every label, number, claim, example and source must be supported or clearly marked as illustrative.
+- **Repository as source of truth:** maintain the approved text blueprint, image asset, status and navigation links together; validate paths and links after changes.
+
+### Principles to adapt rather than copy
+
+- Do not force every Working with AI topic into the Data & AI handbook's page rhythm or recurring visual motifs. Practical workflows need task briefs, inputs, outputs, checks, decisions and failure paths.
+- Do not use a fixed number of pages per topic. Page count follows conceptual complexity and learner need.
+- Do not overuse technical diagrams where a realistic task sequence, annotated example or decision tree teaches better.
+- Do not make the artwork carry all the teaching. Short narration, worked examples and exercises may be needed, particularly for judgement and responsible practice.
+- Do not let visual consistency become sameness. Keep a coherent visual language while choosing the best explanatory form for each concept.
+- Do not generate artwork before the blueprint and narration pass review. Text-first approval reduces rework and protects image-generation effort.
+
+### Visual forms to use selectively
+
+| Learning purpose | Suitable visual form |
+|---|---|
+| Explain an AI concept | Annotated system sketch, input–process–output model, analogy with its limits stated |
+| Understand a task | Task map, job-to-task breakdown, physical/digital/human boundary |
+| Choose an AI opportunity | Decision tree, suitability matrix, assist/augment/automate/non-use comparison |
+| Communicate a request | Annotated task brief, before/after instruction, context stack |
+| Collaborate | Iteration loop, dialogue with labelled human and AI contributions |
+| Work with information | Source trail, evidence ladder, data journey, document transformation |
+| Design a workflow | Swimlane, sequence, handoff map, control points and exception route |
+| Verify | Claim-to-evidence map, test cases, error-spotting example, checklist |
+| Practise responsibly | Scenario decision map, data boundary, risk-control illustration |
+| Measure outcomes | Before/after process map, baseline comparison, quality/time/rework scorecard |
+
+## 23. Global transfer and inclusion checks
+
+Each module should be reviewed against a context set, not just a knowledge-worker office scenario:
+
+- office/administrative work;
+- education and learning;
+- small business and self-employment;
+- agriculture and field work;
+- skilled trades, operations and maintenance;
+- care and public-facing service;
+- creative and technical work;
+- public services and community contexts.
+
+For each representative topic, ask:
+
+- Can a learner with a phone and free/basic access practise the idea?
+- Is there a non-AI or offline alternative where relevant?
+- Are local-language and mixed-language limitations acknowledged?
+- Are examples understandable outside one country or corporate culture?
+- Does the lesson account for physical work, tacit knowledge, human relationships and local conditions?
+- Can a learner with different abilities access the essential content?
+- Does the example avoid requiring confidential employer, client, patient or student information?
+- Is the learner taught to follow applicable workplace policy and seek approval where required?
+
+The goal is not to force every topic to represent every occupation. It is to ensure that the overall curriculum does not mistake office-based digital work for all work.
+
+## 24. Curriculum quality gates
+
+Before a module or topic blueprint is approved:
+
+1. **Need:** identify a real learner need connected to the Pass 02 task taxonomy or capability framework.
+2. **Outcome:** express the learning outcome as an observable learner action.
+3. **Prerequisites:** state required prior knowledge and link to its teaching location.
+4. **Coverage:** map relevant capability IDs and ensure no capability is left without instruction and assessment.
+5. **Accuracy:** distinguish established capability, tool-specific behaviour, uncertainty and illustrative scenario.
+6. **Beginner comprehension:** explain new terms, avoid unexplained acronyms and test the idea in plain language.
+7. **Depth:** include mechanism, example, limitation and practice where appropriate—not just a definition.
+8. **Redundancy:** identify what is genuinely new versus a deliberate reinforcement of an earlier concept.
+9. **Transfer:** demonstrate usefulness beyond one tool, occupation or country.
+10. **Responsible use:** include permission, privacy, verification and human accountability proportionate to the task.
+11. **Assessment:** require learners to demonstrate capability, not merely recognise vocabulary.
+12. **Visual teaching:** select a visual form that explains the core relationship or decision.
+13. **Evidence:** cite material claims and date tool-specific claims.
+14. **Production readiness:** approve text/narration before artwork; then conduct separate visual and integration audits.
+
+## 25. Decisions, open questions and next work
+
+### Recommended decisions from this pass
+
+- Adopt the 12-capability framework (C01–C12) as the working reference architecture.
+- Adopt the three proficiency levels as a practical progression, subject to learner testing.
+- Use the eight-module architecture as the working curriculum blueprint for topic decomposition.
+- Treat responsible practice, verification and human judgement as cross-cutting capabilities, not isolated end-of-book topics.
+- Use the capstone task as the principal integrated assessment model.
+- Apply the adapted visual-handbook quality principles while keeping this project's visual forms and workflow needs distinct.
+
+### Still open / not author-approved
+
+- Final number of published parts, volumes or releases.
+- Final module titles and ordering after pilot testing.
+- Topic count, page count and page formats.
+- Whether the workbook is distributed as one product or a sequence of independently usable modules.
+- Formal content licence and reuse permissions.
+- Pilot cohort, language coverage and evaluation protocol.
+- External reviewer and contributor arrangements.
+
+### Recommended next pass
+
+**Pass 04 — Curriculum Stress Test, Topic Inventory and Dependency Validation.**
+
+Break the eight modules into candidate topics and test the full sequence against:
+- all 12 capabilities and their prerequisites;
+- all 14 Pass 02 task families;
+- global and non-office work contexts;
+- beginner mental-model gaps;
+- duplication, missing concepts and overloaded topics;
+- practical demonstrations and assessment coverage;
+- evergreen foundations versus fast-changing tool/capability material.
+
+Do not start image generation in Pass 04. The next milestone should be an approved topic inventory and dependency map. Only then should representative topic blueprints and a small pilot sequence be developed.
+
+---
+
+**Pass 03 conclusion:** Working with AI should teach people to understand work and AI, choose suitable tasks, communicate and collaborate effectively, build controlled workflows, verify outcomes, practise responsibly and keep improving. The recommended eight-module structure is a stronger teaching hypothesis than a literal nine-part conversion of the research themes, but it remains provisional until tested with real learners.

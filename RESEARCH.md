@@ -685,3 +685,524 @@ Do not start image generation in Pass 04. The next milestone should be an approv
 ---
 
 **Pass 03 conclusion:** Working with AI should teach people to understand work and AI, choose suitable tasks, communicate and collaborate effectively, build controlled workflows, verify outcomes, practise responsibly and keep improving. The recommended eight-module structure is a stronger teaching hypothesis than a literal nine-part conversion of the research themes, but it remains provisional until tested with real learners.
+
+
+# Pass 04 — Curriculum Stress Test, Topic Inventory and Dependency Validation
+
+**Status:** Completed; proposed topic inventory and sequence are ready for author review and representative blueprinting.  
+**Basis:** Pass 02 task research and Pass 03 learner capability architecture.  
+**Scope:** Curriculum structure, topic coverage, prerequisites, teaching progression, assessment and editorial boundaries.  
+**Not included:** Artwork generation, fixed page counts, final publication parts or tool-specific tutorials.
+
+## 26. Executive result
+
+The eight-module architecture survives the stress test, with refinements to its internal sequence and topic boundaries. It is sufficiently coherent to proceed to representative topic blueprints, but the final publication split remains unapproved.
+
+This pass establishes:
+
+- A **44-topic candidate inventory**, with stable IDs WAI-001 to WAI-044.
+- Explicit prerequisite relationships for each topic.
+- A capability-to-topic traceability map for C01–C12.
+- Coverage across all 14 workplace task families (T01–T14).
+- A cross-context inclusion check covering office, field, physical, care, education, small-business and public-service work.
+- A deliberate distinction between evergreen foundations and fast-changing tool/capability material.
+- A list of gaps and risks that have been addressed in the inventory.
+- A proposed learning sequence and criteria for promoting topics into detailed blueprints.
+
+**Recommendation:** Retain eight modules as the working curriculum architecture and use the 44-topic inventory as the current planning baseline. Do not yet declare 44 final chapters, 44 pages or eight publication parts. Topic boundaries and grouping must be tested through blueprinting and reader feedback.
+
+## 27. Stress-test findings and architecture refinements
+
+### What passed
+
+1. The modules progress from mental models and task understanding to selection, communication, collaboration, workflow, assurance, responsibility and adaptation.
+2. The capability framework covers both individual interaction and wider work-process design.
+3. The structure can serve learners across professions without creating a separate curriculum for every occupation.
+4. Verification, domain judgement and responsible practice can be embedded in all modules while retaining dedicated deeper treatment.
+5. A capstone can integrate the complete learning journey using a real or safely simulated task.
+
+### What needed strengthening
+
+| Finding | Risk if ignored | Curriculum response |
+|---|---|---|
+| AI mental models can become too abstract or too technical. | Beginners memorise terminology without knowing how to work with AI. | Teach a practical model of system, model, interface, input, context, output and workflow; explain limitations through examples. |
+| Prompting can be mistaken for the whole skill. | Learners focus on wording tricks rather than task definition, context and evaluation. | Teach task briefs, context selection, examples, constraints and iteration as one communication capability. |
+| Information work can become a catalogue of tool use cases. | Search, summarisation and document tasks are taught without source judgement. | Teach source quality, freshness, provenance, permission and evidence checks within information workflows. |
+| Creation and analysis can become disconnected. | Learners see AI as a content generator rather than a collaborator in problem-solving. | Group use cases around a shared collaboration cycle while retaining distinct examples and checks for text, data, code and media. |
+| Verification is often taught as “ask AI to check itself”. | Circular checking and false confidence. | Teach independent evidence, test cases, calculations, comparison, expert review and uncertainty recording. |
+| Automation is introduced too early. | Learners automate unreliable steps or hide consequential decisions. | Require task boundaries, stable inputs, quality criteria, exception handling, permission and recovery before bounded automation. |
+| Responsible AI is isolated in one late module. | Learners practise unsafe behaviour before learning safeguards. | Make responsible-use checks cross-cutting and teach a dedicated applied module later. |
+| Physical and relationship-centred work is underrepresented. | Curriculum implicitly assumes office-based screen work. | Include field, physical, care, service, community and local-context examples throughout the inventory. |
+| AI capability and tool interfaces change quickly. | Workbook becomes obsolete or vendor-dependent. | Separate evergreen concepts from dated tool demonstrations and Field Notes. |
+| A long topic list can become a long, intimidating book. | Learner abandonment and publication complexity. | Treat 44 as a candidate inventory; group related topics into coherent units and validate modular release options through a pilot. |
+
+### Important conceptual boundaries
+
+- **AI system vs AI tool vs workflow:** the model or capability is not the same as the product interface or the larger process in which it is used.
+- **Prompt vs task brief:** a prompt is one way to communicate; a task brief captures goal, audience, context, constraints, input, output and quality.
+- **Generated answer vs evidence:** a generated explanation is not automatically a reliable source.
+- **Assistance vs automation:** a person using AI to help with a step is not the same as a system performing that step without a person directing each instance.
+- **Output quality vs task outcome:** a polished response may still be wrong, irrelevant, unsafe or unhelpful to the real objective.
+- **Human oversight vs meaningful control:** a human checkpoint must include sufficient information, authority, time and ability to intervene; a nominal approval click is not enough.
+
+## 28. Candidate topic inventory
+
+The inventory contains 44 topics. Each topic has a learning purpose, prerequisites, capability links and a practical learning activity. Topic titles are working titles and may change during blueprinting.
+
+### M1 — Understand AI and Human Work
+
+**Module outcome:** Explain a practical AI mental model, identify what a task involves and recognise where human contribution remains essential.
+
+| ID | Candidate topic | Learner can… | Prerequisites | Capabilities | Practice / evidence |
+|---|---|---|---|---|---|
+| WAI-001 | What Do We Mean by Artificial Intelligence? | Explain AI in plain language and distinguish AI from ordinary fixed-rule software at a useful introductory level. | None | C01 | Classify familiar examples and explain why the label “AI” alone tells little about suitability. |
+| WAI-002 | How an AI Interaction Works | Trace a practical interaction through user, interface, model/system, instructions/context, input, output and surrounding workflow. | WAI-001 | C01 | Annotate a simple interaction and identify which parts are controlled by the user, provider and connected workflow. |
+| WAI-003 | Why AI Can Be Useful—and Why It Can Fail | Explain pattern-based generation, uncertainty, variability, missing context and plausible errors without implying that every AI system works identically. | WAI-001, WAI-002 | C01, C08 | Inspect a deliberately flawed response and identify why fluent wording is not proof. |
+| WAI-004 | Understand Work as Tasks, Not Just Job Titles | Break a job or activity into tasks, inputs, outputs, people, tools and outcomes. | None | C02, C09 | Map one familiar work activity into task steps, including physical and human elements. |
+| WAI-005 | What Should Remain Human? | Identify judgement, accountability, relationships, consent, physical action, local knowledge and exception handling that must remain human-led or meaningfully controlled. | WAI-003, WAI-004 | C02, C09, C10 | Mark a task map with AI-support opportunities, human responsibilities and non-delegable decisions. |
+
+### M2 — Recognise the Right Opportunities
+
+**Module outcome:** Choose whether and how AI should be used for a particular task, based on suitability, risk and alternatives.
+
+| ID | Candidate topic | Learner can… | Prerequisites | Capabilities | Practice / evidence |
+|---|---|---|---|---|---|
+| WAI-006 | Find the Real Problem Before Choosing AI | Translate a broad wish (“use AI”) into a specific task problem and desired outcome. | WAI-004 | C02, C03 | Rewrite a vague AI idea as a measurable task objective. |
+| WAI-007 | Four Ways to Work with AI | Distinguish assist, augment, bounded automation and do-not-use/defer modes. | WAI-001, WAI-003, WAI-006 | C03, C09, C10 | Classify scenarios and explain why a non-AI approach may be best. |
+| WAI-008 | Is This Task Suitable for AI? | Assess clarity, decomposition, input quality, verifiability, variability, context, consequence and workflow fit. | WAI-006, WAI-007 | C03, C09, C10 | Complete a suitability assessment for two contrasting tasks. |
+| WAI-009 | Risk, Impact and Reversibility | Relate error consequences, affected people, reversibility and required human control to the level of checking. | WAI-005, WAI-008 | C03, C09, C10 | Compare a low-consequence draft with a high-consequence decision-support scenario and specify different controls. |
+| WAI-010 | Choose AI, Another Tool—or No Tool | Make and explain a proportionate choice between AI, conventional software, a human expert, a physical process or no intervention. | WAI-007, WAI-008, WAI-009 | C03, C09, C10 | Produce a decision record that includes the non-AI alternative and stop/escalation condition. |
+
+### M3 — Communicate and Provide Context
+
+**Module outcome:** Describe a task clearly, provide appropriate information and define what a useful result should look like.
+
+| ID | Candidate topic | Learner can… | Prerequisites | Capabilities | Practice / evidence |
+|---|---|---|---|---|---|
+| WAI-011 | From Vague Request to Clear Task Brief | Specify goal, audience, task, output and purpose. | WAI-006 | C04 | Convert a vague request into a concise task brief. |
+| WAI-012 | Give AI the Right Context | Select relevant background, definitions, examples, constraints and situational detail without overwhelming the task. | WAI-011 | C04, C05 | Improve a task using a context checklist and explain why each item is relevant. |
+| WAI-013 | Inputs, Files and Data: What Can You Share? | Select permitted inputs and recognise sensitive, confidential, personal, regulated or proprietary information. | WAI-008, WAI-009, WAI-011 | C05, C10 | Replace sensitive sample data with synthetic or safely minimised information. |
+| WAI-014 | Instructions, Examples and Output Formats | Specify steps, boundaries, examples, tone, format, length and constraints where they help. | WAI-011, WAI-012 | C04 | Create two different task briefs for different audiences and output formats. |
+| WAI-015 | Clarify, Iterate and Correct | Ask clarifying questions, diagnose an inadequate response, add missing context and revise requirements. | WAI-011, WAI-012, WAI-014 | C04, C06, C08 | Improve a first result through a documented two- or three-cycle interaction. |
+
+### M4 — Collaborate with AI
+
+**Module outcome:** Use AI as a bounded collaborator for information work, learning, communication, creation and analysis while retaining ownership and checking results.
+
+| ID | Candidate topic | Learner can… | Prerequisites | Capabilities | Practice / evidence |
+|---|---|---|---|---|---|
+| WAI-016 | Search, Research and Find Information | Use AI-supported discovery while distinguishing retrieval, synthesis and unsupported generated claims. | WAI-012, WAI-013 | C05, C06, C08 | Research a low-risk question, trace important claims to original sources and record what remains uncertain. |
+| WAI-017 | Read, Summarise and Transform Documents | Extract key points, compare documents, simplify or translate material while checking omissions and meaning changes. | WAI-012, WAI-013, WAI-014 | C05, C06, C08, C10 | Compare a summary with its source and identify missing qualifications or altered meaning. |
+| WAI-018 | Learn, Explain and Practise with AI | Use AI for explanation, tutoring, translation, simulation and feedback without outsourcing learning. | WAI-014, WAI-015 | C04, C06, C08 | Learn a new concept, then explain it independently and check the explanation against a trusted source. |
+| WAI-019 | Write, Communicate and Collaborate | Draft, rewrite, translate and prepare communications while retaining voice, intent, relationship and accountability. | WAI-014, WAI-015 | C04, C06, C09, C10 | Revise a draft for audience and tone; identify claims and commitments that need human confirmation. |
+| WAI-020 | Create, Design and Develop Ideas | Explore alternatives, produce drafts or prototypes and evaluate fitness, originality, representation and rights. | WAI-014, WAI-015 | C06, C08, C09, C10 | Compare generated options against a brief and justify the selected human-edited result. |
+| WAI-021 | Analyse Information, Data and Patterns | Use AI to help organise, transform, calculate or explore data while checking definitions, assumptions and calculations. | WAI-013, WAI-014, WAI-016 | C05, C06, C08, C09 | Analyse a small synthetic dataset and independently verify selected results and assumptions. |
+| WAI-022 | Work with Code, Technical Tasks and Troubleshooting | Use AI to explain code, draft tests, troubleshoot and document technical work while testing changes and respecting system permissions. | WAI-014, WAI-015, WAI-021 | C06, C08, C09, C10 | Review a proposed code or troubleshooting change in a safe practice environment; identify tests and rollback needs. |
+
+### M5 — Build Reliable Workflows
+
+**Module outcome:** Turn an appropriate one-off interaction into a controlled process with clear steps, responsibilities, checks and recovery.
+
+| ID | Candidate topic | Learner can… | Prerequisites | Capabilities | Practice / evidence |
+|---|---|---|---|---|---|
+| WAI-023 | From One Task to a Workflow | Map a process into steps, inputs, outputs, handoffs and people. | WAI-004, WAI-008, WAI-015 | C02, C03, C07 | Draw a before/after process map and identify where AI adds or removes work. |
+| WAI-024 | Design Human–AI Handoffs | Define what a person gives AI, what AI returns, who reviews it and who acts next. | WAI-023 | C07, C09, C10 | Create a handoff map with named responsibilities and approval points. |
+| WAI-025 | Make Repeated Work Consistent | Use reusable task briefs, templates, checklists and standard inputs without assuming every case is identical. | WAI-014, WAI-023, WAI-024 | C04, C07 | Build and test a reusable template against normal and unusual cases. |
+| WAI-026 | Bounded Automation and Human Controls | Identify a stable, testable step that may be automated and define permissions, limits, monitoring and human approval. | WAI-008, WAI-009, WAI-023, WAI-024, WAI-025 | C03, C07, C08, C09, C10 | Propose a bounded automation and state what it must never decide or do. |
+| WAI-027 | Exceptions, Failure and Recovery | Design for missing inputs, uncertain outputs, unavailable tools, incorrect actions, escalation, rollback and continuity. | WAI-024, WAI-026 | C07, C08, C09, C10 | Walk through a failure scenario and show how work safely resumes. |
+
+### M6 — Verify, Think and Decide
+
+**Module outcome:** Evaluate whether an AI-supported result is sufficiently reliable for its intended use and preserve accountable human decisions.
+
+| ID | Candidate topic | Learner can… | Prerequisites | Capabilities | Practice / evidence |
+|---|---|---|---|---|---|
+| WAI-028 | Why Plausible Output Is Not Proof | Distinguish confidence in presentation from correctness, completeness and evidential support. | WAI-003, WAI-016 | C01, C08 | Identify unsupported statements in a convincing-looking answer. |
+| WAI-029 | Check Facts, Sources and Claims | Trace important claims to authoritative, current and relevant evidence; distinguish primary from secondary sources. | WAI-016, WAI-017, WAI-028 | C05, C08 | Create a claim-to-source check for a short answer. |
+| WAI-030 | Check Numbers, Data and Reasoning | Recalculate, test assumptions, inspect units, compare methods and identify uncertainty. | WAI-021, WAI-028 | C08, C09 | Independently reproduce a small calculation and identify a misleading interpretation. |
+| WAI-031 | Test Outputs, Code and Processes | Use examples, test cases, edge cases, comparison and review to assess output behaviour. | WAI-022, WAI-027, WAI-028 | C07, C08, C09 | Design normal, boundary and failure tests for a proposed output or process. |
+| WAI-032 | Bias, Missing Context and Uncertainty | Identify skewed inputs, unequal performance, missing perspectives, ambiguity and limits of evidence. | WAI-008, WAI-028, WAI-029 | C08, C09, C10 | Compare outputs for different contexts and identify what evidence or expertise is missing. |
+| WAI-033 | Make and Own the Final Decision | Weigh evidence, alternatives, uncertainty, impact and values; know when to approve, reject or escalate. | WAI-009, WAI-029, WAI-030, WAI-032 | C03, C08, C09, C10 | Write a short decision note explaining evidence, trade-offs, human approval and unresolved issues. |
+
+### M7 — Work Responsibly
+
+**Module outcome:** Apply practical safeguards to people, information, systems and decisions, including recognising when AI should not be used.
+
+| ID | Candidate topic | Learner can… | Prerequisites | Capabilities | Practice / evidence |
+|---|---|---|---|---|---|
+| WAI-034 | Privacy, Confidentiality and Data Boundaries | Identify personal, confidential, regulated and proprietary data; minimise, anonymise or avoid sharing it. | WAI-013, WAI-009 | C05, C10 | Make a data-sharing decision for realistic scenarios and choose safe alternatives. |
+| WAI-035 | Security, Access and Untrusted Inputs | Recognise unsafe links, malicious instructions, prompt injection, excessive permissions and risks from connected tools/actions. | WAI-002, WAI-013, WAI-027 | C07, C10 | Inspect a simulated untrusted document or request and specify safe handling. |
+| WAI-036 | Fairness, Inclusion and Accessibility | Consider unequal error, representation, language, disability, access and the people affected by an AI-supported process. | WAI-032 | C09, C10 | Review a scenario for who may be excluded or disproportionately affected. |
+| WAI-037 | Rights, Ownership, Attribution and Transparency | Recognise relevant questions about content rights, licences, attribution, disclosure and organisational policy without treating the workbook as legal advice. | WAI-020, WAI-034 | C06, C10 | Prepare a responsible-use note for an AI-assisted piece of work. |
+| WAI-038 | Human Accountability, Consent and Care | Preserve meaningful human control, consent, professional boundaries, empathy and routes to challenge or appeal. | WAI-005, WAI-009, WAI-024, WAI-033 | C09, C10 | Identify where human contact, approval or an appeal route is required. |
+| WAI-039 | Responsible Use in High-Impact Situations | Recognise safety-critical, rights-affecting and other high-consequence contexts requiring stronger controls, qualified oversight or non-use. | WAI-009, WAI-032, WAI-033, WAI-034, WAI-038 | C03, C08, C09, C10 | Apply a risk-based decision to a simulated high-impact case and justify safeguards or refusal. |
+
+### M8 — Adapt, Measure and Improve
+
+**Module outcome:** Evaluate actual value, learn from experience and transfer sound practice as AI capabilities and work change.
+
+| ID | Candidate topic | Learner can… | Prerequisites | Capabilities | Practice / evidence |
+|---|---|---|---|---|---|
+| WAI-040 | Measure Whether AI Actually Helps | Establish a baseline and compare quality, time, effort, corrections, errors and user outcomes. | WAI-023, WAI-028, WAI-033 | C08, C11 | Compare a task with and without AI using the same evaluation criteria. |
+| WAI-041 | Run Small, Safe Experiments | Form a testable question, choose representative cases, record results and avoid overclaiming from a small sample. | WAI-008, WAI-040 | C03, C10, C11 | Run a low-risk experiment using synthetic or permitted information and document limitations. |
+| WAI-042 | Build Your Personal AI Learning Practice | Track changes, learn from errors, practise deliberately and revisit tool suitability and policy. | WAI-001, WAI-040, WAI-041 | C01, C11, C12 | Create a simple review routine for one task or workflow. |
+| WAI-043 | Adapt Work and Collaborate with People | Explain workflow changes, coordinate roles, maintain worker voice and identify skills that complement AI. | WAI-005, WAI-023, WAI-038, WAI-040 | C07, C09, C10, C12 | Map how a task changes for the people involved and identify training or consultation needs. |
+| WAI-044 | Integrated Capstone: Improve One Real Task Responsibly | Apply the full method: define, select, brief, collaborate, verify, safeguard, measure and decide. | WAI-001 to WAI-043 as relevant; minimum required path: WAI-004, WAI-007, WAI-011, WAI-013, WAI-015, WAI-023, WAI-028, WAI-033, WAI-034, WAI-040 | C01–C12 | Submit a task map, decision rationale, task brief, output/workflow, verification record, risk controls, baseline comparison and adoption/rejection decision. |
+
+## 29. Topic inventory interpretation and grouping rules
+
+The 44 IDs are **learning units**, not automatically 44 chapters or 44 visual pages.
+
+- A topic may need more than one visual page if it contains multiple distinct mechanisms or a complex decision.
+- Closely related topics may be combined into one chapter if their learning outcomes remain clear and the page sequence is readable.
+- A topic must not be compressed merely to hit a target page count.
+- Do not combine topics if doing so hides a prerequisite, introduces too many new concepts or makes assessment ambiguous.
+- A topic may be revisited in another module as deliberate reinforcement, but its first teaching location and later application must be clear.
+- Each topic blueprint must state whether it is **core**, **supporting** or **optional extension**. The current inventory assumes core unless later pilot evidence suggests otherwise.
+- The capstone is an integrated assessment, not a new concept chapter that repeats the entire book.
+
+## 30. Capability-to-topic traceability
+
+The following map identifies where each capability receives explicit teaching. Cross-cutting capabilities are taught and assessed more than once.
+
+| Capability | First explicit teaching | Further development / application |
+|---|---|---|
+| C01 Understand AI | WAI-001 | WAI-002, WAI-003, WAI-028, WAI-042, WAI-044 |
+| C02 Understand work | WAI-004 | WAI-005, WAI-006, WAI-023, WAI-044 |
+| C03 Select opportunities | WAI-006, WAI-007 | WAI-008, WAI-009, WAI-010, WAI-026, WAI-033, WAI-041 |
+| C04 Communicate/specify | WAI-011 | WAI-012, WAI-014, WAI-015, WAI-019, WAI-025 |
+| C05 Information/evidence | WAI-012, WAI-013 | WAI-016, WAI-017, WAI-021, WAI-029, WAI-034 |
+| C06 Collaborate/create | WAI-015 | WAI-016–WAI-022, WAI-025 |
+| C07 Design workflows | WAI-023 | WAI-024–WAI-027, WAI-031, WAI-043 |
+| C08 Verify/reason | WAI-003, WAI-015 | WAI-016–WAI-022, WAI-026–WAI-033, WAI-040 |
+| C09 Domain judgement | WAI-005 | WAI-007–WAI-010, WAI-019–WAI-022, WAI-024, WAI-026–WAI-033, WAI-036, WAI-038, WAI-039, WAI-043 |
+| C10 Responsible practice | WAI-005, WAI-007 | WAI-009, WAI-013, WAI-017, WAI-019–WAI-020, WAI-022, WAI-024, WAI-026–WAI-027, WAI-032–WAI-039, WAI-041, WAI-043 |
+| C11 Measure outcomes | WAI-040 | WAI-041–WAI-044 |
+| C12 Adapt/learn | WAI-042 | WAI-043–WAI-044 |
+
+**Traceability check:** All 12 capabilities have explicit teaching locations and practice evidence. C08, C09 and C10 are deliberately distributed across the learning sequence rather than confined to M6/M7.
+
+## 31. Workplace task-family coverage
+
+All 14 Pass 02 task families are represented. The table identifies natural teaching locations; examples should recur in more than one module where a different learning objective warrants it.
+
+| Task family | Main topic locations | Contexts that should appear |
+|---|---|---|
+| T01 Observe, inspect and sense | WAI-004, WAI-005, WAI-008, WAI-021, WAI-031 | Agriculture, care, maintenance, quality inspection, field work. |
+| T02 Find, retrieve and gather | WAI-016, WAI-029 | Student research, mechanic manuals, policy retrieval, small-business supplier research. |
+| T03 Record, capture and document | WAI-017, WAI-019, WAI-023, WAI-025 | Field notes, service records, meeting notes, handovers, administration. |
+| T04 Understand, learn and explain | WAI-018, WAI-042 | Student learning, worker training, public information, language support. |
+| T05 Communicate and collaborate | WAI-015, WAI-019, WAI-024, WAI-038, WAI-043 | Team coordination, customer service, care, community and supplier interactions. |
+| T06 Create and design | WAI-020 | Teaching materials, product concepts, communications, creative work. |
+| T07 Analyse and interpret | WAI-021, WAI-030, WAI-032 | Small-business records, operational data, survey results, field observations. |
+| T08 Decide and exercise judgement | WAI-005, WAI-009, WAI-010, WAI-033, WAI-039 | Professional review, safety, resource allocation, public service. |
+| T09 Plan and coordinate | WAI-023–WAI-027, WAI-043 | Scheduling, project coordination, field operations, logistics. |
+| T10 Execute, operate and maintain | WAI-022–WAI-027, WAI-031 | Technical support, maintenance, production, approved work procedures. |
+| T11 Serve, support and care | WAI-018, WAI-019, WAI-038, WAI-039 | Education, customer support, health administration, care and public-facing service. |
+| T12 Monitor, assure and protect | WAI-026–WAI-039 | Quality control, compliance support, security, safety and service assurance. |
+| T13 Sell, market and build relationships | WAI-019, WAI-020, WAI-033, WAI-037, WAI-038 | Small retailers, independent professionals, client communication and sales. |
+| T14 Administer and manage resources | WAI-017, WAI-019, WAI-021, WAI-023–WAI-027, WAI-040 | Office administration, purchasing, records, finance support and small organisations. |
+
+**Coverage caveat:** A topic reference does not mean every task family needs a dedicated lesson. The curriculum teaches transferable methods and uses representative cases. Examples must not imply that AI is suitable for every task in a family.
+
+## 32. Dependency validation
+
+### Dependency principles
+
+1. Every topic has either no prerequisite or a link to an earlier topic in the inventory.
+2. Prerequisites refer to concepts already introduced; later topics may deepen them.
+3. Cross-cutting safeguards can be introduced early and then revisited in greater depth.
+4. The sequence should be navigable for a beginner; no topic should require unexplained terminology from a later module.
+5. A learner may consult topics non-linearly for reference, but the core learning route should preserve the recommended sequence.
+6. The capstone may use any suitable task, but its required path must be achievable without reading every optional example.
+
+### Core route
+
+```text
+M1: WAI-001 → 002 → 003
+       + WAI-004 → 005
+                 ↓
+M2: WAI-006 → 007 → 008 → 009 → 010
+                 ↓
+M3: WAI-011 → 012 → 013 → 014 → 015
+                 ↓
+M4: WAI-016 → 017 / 018 / 019 / 020 / 021 / 022
+                 ↓
+M5: WAI-023 → 024 → 025 → 026 → 027
+                 ↓
+M6: WAI-028 → 029 / 030 / 031 / 032 → 033
+                 ↓
+M7: WAI-034 → 035 / 036 / 037 / 038 → 039
+                 ↓
+M8: WAI-040 → 041 → 042 / 043 → 044
+```
+
+This is a readable overview, not a complete graph. The topic-level prerequisite column is authoritative. Some branches can be studied in parallel after their prerequisites are met.
+
+### Dependency issues caught and corrected
+
+- WAI-003 is placed before task suitability so that learners understand uncertainty before making use decisions.
+- WAI-004 introduces task decomposition before task selection and workflow design.
+- WAI-013 appears before document/data collaboration examples that could expose sensitive information.
+- WAI-016 and WAI-029 distinguish finding information from validating claims.
+- WAI-021 precedes WAI-030 so that analysis is introduced before independent numerical checks.
+- WAI-023 to WAI-027 build process design before bounded automation and recovery.
+- WAI-028 is taught before detailed verification methods, establishing why checking is necessary.
+- WAI-033 requires evidence and risk understanding before accountable decisions.
+- WAI-034 and WAI-035 distinguish data privacy from system/security threats.
+- WAI-039 consolidates high-impact use after learners understand risk, evidence, accountability and safeguards.
+- WAI-040 precedes experimentation and adaptation so that learners measure against a baseline rather than infer success from impressions.
+
+### Dependency caveats to preserve during blueprinting
+
+- WAI-003 must not imply that all AI systems are generative language models; explain the scope of the examples.
+- WAI-013 must distinguish public, personal, confidential, regulated and proprietary information without giving jurisdiction-specific legal advice.
+- WAI-022 must remain tool-agnostic and use a safe sandbox/example; it must not encourage running unreviewed generated code in production.
+- WAI-026 must not imply that a human approval checkbox is sufficient oversight.
+- WAI-035 must explain that untrusted content may appear in documents, webpages, messages or retrieved material, not just in a prompt.
+- WAI-037 must not make universal legal claims about copyright or ownership; direct learners to applicable law, licences and organisational policy.
+- WAI-039 must avoid presenting a single risk score as a universal compliance test.
+- WAI-040/041 must distinguish small learning experiments from statistically conclusive research or proof of organisation-wide productivity.
+
+## 33. Global and non-office context stress test
+
+### Required context distribution
+
+No single occupation should dominate the examples. Across the workbook, the following contexts should recur:
+
+| Context | Learning examples to include |
+|---|---|
+| Office and administration | Document processing, meeting notes, records, scheduling and customer correspondence. |
+| Education and learning | Explaining concepts, lesson preparation, feedback and independent study. |
+| Small business and self-employment | Product information, customer communication, inventory summaries, proposals and bookkeeping support. |
+| Agriculture and field work | Field observations, translation of trusted guidance, records, weather/market information and local conditions. |
+| Skilled trades and maintenance | Manuals, troubleshooting preparation, work notes, parts information and safety boundaries. |
+| Care and public-facing work | Communication support, translation, handover preparation, consent, empathy and escalation. |
+| Technical and creative work | Code, tests, data analysis, design, media and rights checks. |
+| Public services and community | Plain-language information, accessibility, multilingual support, due process and human appeal. |
+
+### Inclusion checks
+
+- Do not assume a laptop, continuous broadband, paid subscription or enterprise account.
+- Include phone-friendly and low-bandwidth activities where practical.
+- Use synthetic data or public examples; never require learners to upload workplace, client, student or patient data.
+- Provide a non-AI path for each essential exercise.
+- Do not treat model fluency in a language as proof of accuracy in a local dialect or culturally specific setting.
+- Make examples understandable without assuming a US/UK corporate workplace.
+- Include local units, currencies, names and conventions only when the example explains them.
+- Show that physical observation, skilled action, care and relationship work cannot be replaced by a text response.
+- Include accessibility needs and alternative formats.
+- Do not portray limited access as lack of ability or motivation.
+
+### Coverage risk
+
+The curriculum still has a natural bias toward digital tasks because many AI interactions occur through digital interfaces. This cannot be eliminated by adding a single farmer or tradesperson example. The production team must check the distribution of examples across the whole workbook and ensure that physical, social and informal work is represented in the actual teaching, not just in captions.
+
+## 34. Evergreen foundations vs evolving material
+
+The workbook should contain stable principles and only the minimum fast-changing detail needed to teach them.
+
+| Evergreen workbook content | Evolving / dated content |
+|---|---|
+| AI mental models and limits | New model families and capability claims |
+| Task decomposition and suitability | New task-specific product features |
+| Task briefs, context and communication | Interface-specific prompting controls |
+| Source quality and evidence | Search/retrieval product behaviour |
+| Iteration and human collaboration | Model-specific interaction modes |
+| Workflow design and bounded automation | New agents, connectors and integrations |
+| Verification and testing principles | Tool-specific evaluation features |
+| Privacy, security and accountability principles | Current provider settings, policies and terms |
+| Outcome measurement | New benchmark results and adoption statistics |
+| Adaptability and learning | Current labour-market forecasts and product comparisons |
+
+**Editorial rule:** teach the durable method in the workbook; place dated product demonstrations, screenshots, pricing, availability and rapidly changing capability claims in Field Notes or clearly dated companion material. Never let a tool demonstration become the only way to understand a concept.
+
+## 35. Redundancy and boundary control
+
+Some repetition is necessary for learning. The question is whether a later topic adds a new level of understanding or merely repeats an earlier explanation.
+
+| Potential overlap | Boundary |
+|---|---|
+| WAI-003 vs WAI-028 | WAI-003 introduces limitations and uncertainty; WAI-028 develops the principle that plausible output is not evidence. |
+| WAI-006 vs WAI-011 | WAI-006 defines the work problem and outcome; WAI-011 translates it into a task brief for AI. |
+| WAI-012 vs WAI-013 | WAI-012 teaches relevant context; WAI-013 teaches permission and data boundaries. |
+| WAI-014 vs WAI-015 | WAI-014 specifies the request; WAI-015 improves it through interaction and feedback. |
+| WAI-016 vs WAI-029 | WAI-016 finds and synthesises information; WAI-029 verifies claims and sources. |
+| WAI-021 vs WAI-030 | WAI-021 explores and interprets data; WAI-030 independently checks calculations and reasoning. |
+| WAI-023 vs WAI-024 | WAI-023 maps the process; WAI-024 defines human–AI responsibility and handoffs. |
+| WAI-025 vs WAI-026 | WAI-025 standardises repeatable work; WAI-026 decides whether a bounded step can be automated safely. |
+| WAI-027 vs WAI-031 | WAI-027 designs workflow recovery; WAI-031 tests output and process behaviour. |
+| WAI-032 vs WAI-036 | WAI-032 addresses epistemic bias, missing context and uncertainty; WAI-036 addresses fairness, access and effects on people. |
+| WAI-033 vs WAI-038 | WAI-033 teaches accountable decision-making; WAI-038 covers consent, human relationship and meaningful control. |
+| WAI-040 vs WAI-041 | WAI-040 defines measurement and baseline; WAI-041 teaches how to run a small controlled experiment. |
+| WAI-042 vs WAI-043 | WAI-042 is personal learning and adaptation; WAI-043 is work redesign and collaboration with other people. |
+
+## 36. Curriculum gaps and deliberate exclusions
+
+### Gaps now explicitly covered
+
+- AI system/tool/workflow distinctions: WAI-001/002.
+- Limits, uncertainty and plausible errors: WAI-003/028.
+- Task decomposition and non-digital work: WAI-004/005.
+- Appropriate non-use and alternatives: WAI-007/010.
+- Data permission and minimisation: WAI-013/034.
+- Source provenance and evidence: WAI-016/029.
+- Learning with AI without outsourcing understanding: WAI-018.
+- Rights and transparency: WAI-037.
+- Security and prompt injection: WAI-035.
+- Accessibility and unequal impact: WAI-036.
+- Consent, human control and appeal: WAI-038.
+- Failure, rollback and continuity: WAI-027.
+- Baselines and real outcome measurement: WAI-040/041.
+- Workforce adaptation and worker voice: WAI-043.
+
+### Deliberately not standalone core topics
+
+- Long lists of prompt formulas or “magic prompts”.
+- Tutorials for individual vendors and interface features.
+- Deep neural-network mathematics or model-training implementation.
+- A separate chapter for every profession.
+- A catalogue of AI products, rankings or pricing.
+- Speculative predictions about which jobs will disappear.
+- Advanced enterprise architecture, MLOps or model governance implementation.
+- Jurisdiction-specific legal interpretation.
+
+These may appear as short contextual explanations, dated Field Notes or optional extensions if they serve a defined learner outcome. They should not displace core transferable capabilities.
+
+## 37. Module load and sequencing assessment
+
+| Module | Topics | Load assessment | Recommendation |
+|---|---:|---|---|
+| M1 Understand AI and Human Work | 5 | Moderate; foundations are conceptually dense. | Keep five topics. Use concrete everyday examples and avoid technical digressions. |
+| M2 Recognise the Right Opportunities | 5 | Moderate; the decision framework is central. | Keep five topics and use contrasting low/high-risk cases. |
+| M3 Communicate and Provide Context | 5 | Moderate; strong practical progression. | Keep five topics; avoid turning it into a prompt cookbook. |
+| M4 Collaborate with AI | 7 | Heaviest module; covers distinct work modes. | Keep seven learning units for now, but group them into two strands: information/learning/communication and creation/analysis/technical work. Consider splitting the module only if pilot evidence shows cognitive overload. |
+| M5 Build Reliable Workflows | 5 | Moderate to high conceptual density. | Keep five topics; use one continuous workflow case and progressively add controls. |
+| M6 Verify, Think and Decide | 6 | High importance; multiple forms of verification. | Keep six topics; ensure each has a distinct checking method and avoid one generic checklist repeated six times. |
+| M7 Work Responsibly | 6 | Broad but necessary. | Keep six topics; teach safeguards earlier as cross-cutting checks. Avoid turning the module into legal advice. |
+| M8 Adapt, Measure and Improve | 5 | Moderate; capstone integrates prior learning. | Keep five topics; make measurement concrete and capstone achievable with free/basic tools. |
+
+M4 is the most likely module to need restructuring after the first pilot. M6 and M7 are conceptually dense and require careful visual sequencing. Module size alone is not a reason to split or merge; learner effort and conceptual coherence are the deciding factors.
+
+## 38. Proposed learner routes
+
+A broad audience needs one coherent core route with different examples and optional depth—not eight separate occupational books.
+
+### Core route
+
+All learners follow the eight modules and complete a capstone using a task relevant to their own context.
+
+### Optional context routes
+
+Examples can be selected from:
+- learning and education;
+- office and administration;
+- small business and independent work;
+- field, agriculture and skilled trades;
+- care, service and public work;
+- technical and creative work.
+
+These are example collections, not separate prerequisites or different curricula.
+
+### Low-resource route
+
+Every essential activity should be possible with:
+- a free/basic AI service where available, or a supplied illustrative output;
+- a phone or printed worksheet where feasible;
+- synthetic/public information;
+- a non-AI alternative;
+- no requirement to connect a workplace account or upload private data.
+
+If an AI service is unavailable, a learner can still complete the reasoning, suitability, verification and workflow-design activity using a supplied sample output. The learning outcome is not dependent on access to a particular product.
+
+## 39. Blueprint-readiness and production gates
+
+A topic may move from inventory to detailed blueprint only when it passes these checks:
+
+1. **Unique learner need:** one sentence explains why the topic is needed.
+2. **Observable outcome:** learner action is assessable.
+3. **Prerequisite integrity:** every prerequisite is introduced earlier or clearly marked as optional background.
+4. **Capability traceability:** at least one C01–C12 link is justified.
+5. **Task relevance:** link to one or more T01–T14 families or explain why the topic is foundational across tasks.
+6. **Conceptual boundary:** state what the topic teaches and what it deliberately leaves to another topic.
+7. **First-principles explanation:** explain the underlying idea before introducing labels or jargon.
+8. **Worked example:** include a realistic, sufficiently contextualised example.
+9. **Failure or limitation:** identify at least one way the method can fail or be misused.
+10. **Responsible-use check:** include permission, privacy, security, fairness, rights, consent or accountability where relevant.
+11. **Practice and assessment:** learners demonstrate the capability, not merely recall terms.
+12. **Global transfer:** example does not depend on one vendor, country or office setting.
+13. **Visual rationale:** select a diagram or visual form because it teaches a relationship, sequence, boundary or decision.
+14. **Narration approval:** approve the conceptual explanation and labels before artwork.
+15. **Evidence review:** source claims that need support; date and qualify fast-changing claims.
+16. **Independent audits:** SME accuracy, beginner comprehension, visual teaching, accessibility and integration are checked separately.
+
+### Adapted production sequence from From Data To Decisions
+
+```text
+Topic inventory
+      ↓
+Topic need + capability + prerequisites
+      ↓
+First-principles explanation and narration
+      ↓
+Architecture / gap / redundancy review
+      ↓
+SME accuracy review
+      ↓
+Beginner comprehension review
+      ↓
+Author approval of text blueprint
+      ↓
+Visual concept and artwork
+      ↓
+Visual teaching + legibility + accessibility audit
+      ↓
+Repository integration + link / asset validation
+      ↓
+Publication status and review date
+```
+
+This preserves the strongest production discipline of the Data & AI Visual Handbook while adapting the actual learning artefacts to practical AI collaboration.
+
+## 40. Pass 04 decisions and open items
+
+### Recommended working decisions
+
+- Retain the eight-module curriculum architecture.
+- Adopt WAI-001 to WAI-044 as the candidate topic inventory and stable working IDs.
+- Treat topic IDs as references for blueprints and navigation, not necessarily printed labels.
+- Retain C01–C12 and T01–T14 as traceability frameworks.
+- Teach C08 verification, C09 domain judgement and C10 responsible practice throughout the curriculum.
+- Keep M4 as seven learning units but flag it for pilot-based load review.
+- Keep the workbook evergreen and place dated product instructions and changing capability claims in Field Notes.
+- Use one common core curriculum with context-specific examples and a low-resource learning route.
+- Require text/narration approval before artwork and independent quality audits after artwork.
+
+### Not yet approved
+
+- The final number of chapters, pages, books, parts or releases.
+- Whether the eight modules will be eight separately published units.
+- Whether all 44 topics remain separate after blueprinting.
+- The final order of topics where pilot evidence suggests a better sequence.
+- Detailed artwork style, recurring characters and page templates.
+- Formal reuse licence, release schedule and pilot cohort.
+
+### Next recommended pass
+
+**Pass 05 — Representative Topic Blueprinting and Teaching-Depth Prototype.**
+
+Select a small, deliberately varied set of topics from the inventory to test the curriculum before scaling production. Recommended prototypes:
+
+- WAI-003 — Why AI Can Be Useful—and Why It Can Fail (mental model and conceptual accuracy).
+- WAI-008 — Is This Task Suitable for AI? (decision framework).
+- WAI-012 — Give AI the Right Context (communication and practical demonstration).
+- WAI-016 — Search, Research and Find Information (evidence and verification).
+- WAI-024 — Design Human–AI Handoffs (workflow and human control).
+- WAI-035 — Security, Access and Untrusted Inputs (responsible use and security).
+- WAI-040 — Measure Whether AI Actually Helps (outcomes and evaluation).
+
+For each prototype, produce the text blueprint and narration first, check prerequisites and conceptual boundaries, then conduct SME and beginner review. Do not generate artwork until those text artefacts are approved.
+
+---
+
+**Pass 04 conclusion:** The eight-module architecture is sufficiently coherent to advance. The 44-topic inventory now connects learner outcomes to workplace tasks, prerequisites, practice and assessment. It is a strong planning baseline, not a final page or publication plan. The next risk to resolve is not curriculum coverage alone; it is whether representative topics can teach the ideas clearly and at a consistent depth to actual beginners.

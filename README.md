@@ -7,7 +7,7 @@ A global, open-access learning project by Ankit Rathi.
 
 ## Start here
 - [Project guide](PROJECT.md) — purpose, audience, scope, products, editorial standards, responsible AI, visual system, workflow and decisions.
-- [Research and learning architecture](RESEARCH.md) — Pass 02 task research and Pass 03 learner capabilities, dependencies, curriculum, assessment and visual pedagogy.
+- [Research and learning architecture](RESEARCH.md) — Pass 02 task research; Pass 03 capabilities and curriculum; Pass 04 stress test, 44-topic inventory, prerequisites and coverage maps.
 
 ## Core principle
 **Better human capability through better AI collaboration.** AI is not the objective; better human and organisational outcomes are.
@@ -17,10 +17,10 @@ A global, open-access learning project by Ankit Rathi.
 2. Working with AI — Field Notes.
 3. AI Work Transformation Library.
 
-Pass 03 recommends an eight-module learning architecture for blueprinting and pilot testing. It is not an approved publication split; the final number of parts remains open.
+Pass 04 validates the eight-module architecture as a working baseline and defines 44 candidate topics (WAI-001–WAI-044). Neither the topic count nor publication split is final; both remain subject to blueprinting and learner testing.
 
 ## Working method
-Research → capability outcomes → dependency-aware curriculum → topic blueprint → SME/beginner review → artwork → visual teaching audit → integration validation → publication.
+Research → capability outcomes → topic inventory and dependency validation → topic blueprint → SME/beginner review → artwork → visual teaching audit → integration validation → publication.
 
 The repository is intentionally kept small. Keep durable project guidance in PROJECT.md and research/curriculum evidence in RESEARCH.md. Add separate files only when a distinct artefact genuinely needs independent maintenance.
 

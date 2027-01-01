@@ -155,13 +155,14 @@ Key risks: scope creep, tool churn, over-technical explanations, decorative visu
 - Transparent publishing governance.
 
 ### Curriculum architecture — working recommendation, not author-approved publication structure
-- Pass 03 defines 12 learner capabilities (C01–C12), three proficiency levels and an eight-module curriculum hypothesis for blueprinting and pilot testing.
+- Pass 03 defines 12 learner capabilities (C01–C12), three proficiency levels and an eight-module curriculum hypothesis.
+- Pass 04 validates the eight-module architecture as a working baseline and defines 44 candidate topics (WAI-001–WAI-044), with prerequisite, capability and task-family traceability. Topic count and publication grouping remain provisional pending blueprinting and learner testing.
 - The earlier nine-theme sequence from Pass 02 remains a useful research clustering, but is not the recommended module structure.
 - The final number of published parts, volumes or releases remains open until topic inventory, dependency validation and learner testing are complete.
 
 ### Open decisions
 - Formal content licence and reuse permissions.
-- Final curriculum structure, module names/order and number of published parts.
+- Final curriculum structure, module names/order, topic grouping and number of published parts after blueprinting and learner testing.
 - Publication/distribution formats.
 - Pilot audience and evaluation method.
 - External contributor and reviewer model.

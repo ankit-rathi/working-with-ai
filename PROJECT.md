@@ -154,12 +154,14 @@ Key risks: scope creep, tool churn, over-technical explanations, decorative visu
 - Independent content and artwork audits.
 - Transparent publishing governance.
 
-### Hypothesis, not approved
-- A nine-part curriculum.
+### Curriculum architecture — working recommendation, not author-approved publication structure
+- Pass 03 defines 12 learner capabilities (C01–C12), three proficiency levels and an eight-module curriculum hypothesis for blueprinting and pilot testing.
+- The earlier nine-theme sequence from Pass 02 remains a useful research clustering, but is not the recommended module structure.
+- The final number of published parts, volumes or releases remains open until topic inventory, dependency validation and learner testing are complete.
 
 ### Open decisions
 - Formal content licence and reuse permissions.
-- Final curriculum structure and number of parts.
+- Final curriculum structure, module names/order and number of published parts.
 - Publication/distribution formats.
 - Pilot audience and evaluation method.
 - External contributor and reviewer model.

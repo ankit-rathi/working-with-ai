@@ -295,3 +295,28 @@ Use project release versions and note/artwork versions. Keep a material change h
 6. Publish a labelled pilot, evaluate feedback and expand deliberately.
 
 Pass 07 is an architecture recommendation; no website has been implemented and no artwork has been generated. See RESEARCH.md for the detailed reader specification, metadata, target structure, acceptance criteria and open decisions.
+
+
+## 16. Content production workflow and governance (Pass 08)
+
+Pass 08 establishes an end-to-end gated workflow from topic selection to release and maintenance. The production stages are: topic authorisation → evidence and blueprint → narration → architecture review → independent SME/beginner/editorial review → text approval → visual teaching plan and map → frozen artwork brief → controlled artwork generation → visual and accuracy review → combined-note alignment → reader integration → publication approval → release and maintenance.
+
+Content, artwork and publication have separate status fields. A text-approved note with artwork pending is a valid intermediate state, not a published illustrated note. The author/editorial owner retains final approval; AI systems and external generation accounts cannot approve publication.
+
+Artwork may be generated using a separate account. Each hand-off must include the approved brief, exact labels, style rules, author-approved reference images with stated purposes, prompt package, versions and acceptance criteria. Generated candidates return to the repository for review. The repository remains the source of truth.
+
+### Artwork start conditions
+
+Controlled visual experiments can begin when a small representative set has approved narration, visual plans/maps and complete artwork-ready briefs. These experiments test visual style and consistency; they are not production approval.
+
+A reusable reference-artwork set and prompt package are approved only after candidate review. Production artwork for a pilot batch can then begin for notes whose content, brief and dependencies are stable. The entire 44-topic inventory does not need to be completed first, but the relevant notes must pass their own gates.
+
+### Governance
+
+Use concise review records, explicit Pass/Revise/Fail decisions, defect severity and ownership, versioned content/brief/artwork, batch records and release notes. Critical conceptual, safety, evidence, accessibility or dependency defects block publication. Do not store verbose AI chat transcripts as approval evidence.
+
+### Reuse in From Data To Decisions
+
+The transferable element is the governance system: text-first approval, source-of-truth separation, stable IDs, visual-to-narration mapping, curated references, cross-account hand-off, independent reviews, batch controls and combined-note validation. Do not copy Working with AI's curriculum, IDs, audience, visual brand, references or page template. Adapt the process to the Data & AI Visual Handbook only after this project has completed and learned from a real pilot.
+
+See Pass 08 in RESEARCH.md for the full stage gates, status model, role ownership, hand-off protocol, artwork readiness criteria, defect controls and next steps.

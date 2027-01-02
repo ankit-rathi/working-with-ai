@@ -58,6 +58,10 @@ The previous desk review is not independent SME approval or actual beginner test
 7. Inspect and select the Working with AI reference master/set.
 8. Freeze prompt/session package and separately authorise a production batch.
 
+## Repository validation checkpoint
+
+The standard-library integrity validator and GitHub Actions workflow are implemented. The latest run (#4) passed on 2 January 2027. It checks topic identity/sections, required repository paths, local links, candidate-asset hygiene and page-to-blueprint identity. It does not assess teaching accuracy or image quality.
+
 ## Publication work still open
 
 Technical proof of the recommended static publishing platform; reader-page metadata/layout; approved artwork and alt text; automated repository integrity checks; mobile, print, keyboard, accessibility and low-bandwidth testing; final workbook grouping based on learner evidence.

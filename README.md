@@ -28,6 +28,7 @@ A global, open-access learning project by Ankit Rathi.
 | VISUAL_REFERENCE_STANDARD.md | Author-approved visual master and reference policy |
 | VISUAL_ACCEPTANCE_RUBRIC.md | Candidate evidence, blockers and review decisions |
 | VISUAL_GENERATION_SESSION_KIT.md | Cross-account generation procedure |
+| REPOSITORY_INTEGRITY_CHECKS.md | Automated structural checks and their limits |
 | PILOT_PLAN.md | Prototype scope and learner-testing plan |
 | templates/ | Reusable topic, visual prompt and review templates |
 | CONTEXT_HANDOFF.md | Portable operating instructions for a fresh session |
@@ -49,6 +50,7 @@ Content, artwork and publication have separate readiness states. A draft or revi
 - Their narration, visual plans and artwork briefs remain drafts pending author and independent reviews.
 - Working with AI has no approved visual master/reference lock yet.
 - Artwork generation is not yet authorised. The first controlled experiments may begin after explicit author approval of selected text, visual plans/maps and frozen briefs.
+- Structural repository checks and GitHub Actions validation are implemented; latest run passed.
 - No reader pages or public website have been implemented.
 
 ## Relationship to From Data To Decisions

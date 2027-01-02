@@ -33,6 +33,7 @@ Passes 01–10 are complete as strategy, research, curriculum, production archit
 - Never overwrite approved assets or change approval status without the author.
 - Commit to main; fetch current SHA before writes; verify commits and links.
 - README is entry point; Roadmap is the single live status source.
+- Run scripts/check_repository_integrity.py locally; GitHub Actions validates pushes and pull requests. The checks are structural, not editorial/visual approval.
 
 ## Next author checkpoint
 Review the seven topic files. Approve/revise selected narration and visual plans. After the first two or three are approved, prepare controlled visual experiments for WAI-004, WAI-008 and WAI-024. The author selects a visual master only after inspecting actual candidates.

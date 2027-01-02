@@ -1206,3 +1206,313 @@ For each prototype, produce the text blueprint and narration first, check prereq
 ---
 
 **Pass 04 conclusion:** The eight-module architecture is sufficiently coherent to advance. The 44-topic inventory now connects learner outcomes to workplace tasks, prerequisites, practice and assessment. It is a strong planning baseline, not a final page or publication plan. The next risk to resolve is not curriculum coverage alone; it is whether representative topics can teach the ideas clearly and at a consistent depth to actual beginners.
+
+
+# Pass 05 — Visual Learning Note Product Architecture
+
+**Status:** Completed; product architecture recommended as the working baseline, subject to author review.  
+**Core production decision:** Artwork generation is deferred until the curriculum, topic architecture, narration and visual teaching briefs are finalised and approved.  
+**Purpose:** Define the smallest reusable learning and publishing unit for *Working with AI*, before building a workbook or commissioning artwork.
+
+## 1. Executive decision
+
+The primary publishing unit will be the **Visual Learning Note (VLN)**: a self-contained, accessible learning experience that combines one principal visual teaching composition with concise, complete narration and a practical connection.
+
+The project will first build a coherent collection of approved text-led learning notes and visual plans. Artwork is generated only in a later, controlled production phase, after the relevant text and visual intent are stable. The workbook is compiled from the approved collection; it does not dictate the initial production workflow.
+
+This is an adaptation of the disciplined, first-principles, text-before-artwork method used by *From Data To Decisions — Data & AI Visual Handbook*. It is not a copy of that project's curriculum, exact page template or visual narrative.
+
+## 2. Product architecture: separate the learning unit, visual asset and publication surface
+
+These are related but distinct objects:
+
+1. **Topic / learning unit:** the bounded concept or capability the learner needs to understand. It has a stable WAI identifier, outcome, prerequisites and conceptual boundaries.
+2. **Visual Learning Note:** the complete teaching package for that topic: approved narration, visual teaching plan, examples, limitations, practice or reflection, references and review metadata.
+3. **Artwork asset or sequence:** the visual expression of the approved teaching plan. It may be one composition or a deliberately linked sequence. It is not itself the whole learning unit.
+4. **Reader page:** the web/publishing presentation that places artwork and narration together with navigation and supporting information.
+5. **Workbook edition:** a curated, sequenced, versioned compilation of approved notes, exercises and learning routes.
+
+This separation allows a note to be published and revised independently, and the same approved content to be reused on the website and in a workbook without maintaining duplicate explanations.
+
+## 3. Definition and purpose of a Visual Learning Note
+
+A VLN is complete when a motivated beginner can use its artwork and narration to understand the intended idea, connect it to work, recognise important limitations and know what to do next—without requiring a live instructor.
+
+Each note should answer:
+- What is the learner trying to understand or become able to do?
+- What is the central idea?
+- What relationship, mechanism, sequence, distinction or decision should the visual make clear?
+- What explanation is necessary beyond the visual?
+- Where does this matter in actual work?
+- What can go wrong, and what human judgement or safeguard is required?
+- What should the learner remember or practise?
+
+A note is not simply an infographic with a caption, a long article with a picture, a prompt collection, or a product tutorial.
+
+## 4. Canonical content architecture
+
+Every topic should use a common content record, while allowing the visible page to remain natural and concise.
+
+### Required planning and editorial fields
+
+| Field | Requirement |
+|---|---|
+| Topic ID and title | Stable WAI identifier and clear learner-facing title. |
+| Module and sequence | Current curriculum location; mark provisional if not yet locked. |
+| Learner need | The problem, confusion or capability gap addressed. |
+| Learning outcome | Observable statement of what the learner can explain, judge or do. |
+| Prerequisites | Earlier ideas needed; no hidden dependency on later topics. |
+| Core message | One sentence expressing the central teaching point. |
+| Scope and boundaries | What this note covers and what belongs elsewhere. |
+| Conceptual explanation | Accurate first-principles explanation, including necessary terminology. |
+| Worked example | A realistic and sufficiently contextualised example. |
+| Workplace transfer | How the idea applies across relevant work contexts. |
+| Limitations and risks | Important failure modes, uncertainty and responsible-use implications. |
+| Practice / reflection | A proportionate activity, decision or question where useful. |
+| Takeaway | A concise principle or action to retain. |
+| Evidence and references | Sources for claims that require support; dates and qualifications for evolving claims. |
+| Related topics | Prerequisite, follow-on and complementary notes. |
+
+### Visual planning fields (completed before artwork)
+
+| Field | Requirement |
+|---|---|
+| Visual teaching purpose | What the reader should understand by looking at the visual. |
+| Main visual structure | E.g. process, comparison, map, cycle, decision tree, annotated scenario, system or layered explanation. |
+| Key elements and relationships | The essential objects, labels, links, sequence and boundaries. |
+| Visual-to-narration map | Which parts of the narration are shown visually, which are explained in text, and where both reinforce a critical point. |
+| Composition and density | Proposed hierarchy, reading path, emphasis and appropriate amount of detail. |
+| Artwork count rationale | Why one composition is sufficient or why a sequence is necessary. |
+| Accessibility notes | Legibility, contrast, non-colour cues, reading order and text alternatives. |
+| Production brief | Final, self-contained instruction for artwork creation after approval. |
+
+### Publication metadata
+
+Record content status, artwork status, narration version, artwork version, reviewer/approval state, sources, last-reviewed date, change history and links to related notes. Do not mark a topic published merely because its text or image exists.
+
+## 5. Relationship between artwork and narration
+
+The artwork and narration have different but complementary jobs.
+
+**Artwork should:**
+- make the central idea visible;
+- show relationships, mechanisms, sequences, decisions, contrasts or boundaries;
+- provide a memorable mental model;
+- use labels and examples only where they improve understanding;
+- guide the reader through a clear visual reading order.
+
+**Narration should:**
+- teach the complete idea in plain language;
+- explain why the visual matters and how to interpret it;
+- clarify nuance, assumptions and limitations that cannot be shown efficiently;
+- connect the idea to practical work;
+- avoid mechanically describing every visible object;
+- avoid repeating the artwork word for word.
+
+**Shared responsibility:** the artwork and narration must agree on terminology, direction, sequence, examples, claims and conclusions. Neither may introduce a different model or contradict the other.
+
+### Artwork deferred, alignment designed now
+
+Deferring artwork must not mean ignoring visual teaching until the end. During text development, each note must have a visual teaching plan and a visual-to-narration map. These are planning artefacts, not generated artwork.
+
+After artwork is eventually produced, a dedicated alignment audit must verify:
+1. every important visual label and relationship is supported by the approved explanation;
+2. the artwork communicates the intended core message without misleading simplification;
+3. the narration explains important visual elements and does not conflict with them;
+4. critical limitations and human boundaries are not omitted;
+5. no new unsupported claim, example or terminology has appeared in the image;
+6. the combined experience is understandable in its intended reading order.
+
+If the artwork reveals a genuine teaching gap, revise the narration and/or artwork together, re-review the change and version both. Do not force text to defend a misleading visual.
+
+## 6. Minimum and extended note formats
+
+### Minimum publishable note
+
+A note may be concise, but must include:
+1. title and topic identity;
+2. a clear learning outcome or learning promise;
+3. approved narration that explains the complete topic;
+4. one defined visual teaching purpose and visual plan;
+5. a practical example or transfer to work;
+6. important limitation / safeguard where relevant;
+7. a memorable takeaway;
+8. appropriate references and related-topic navigation.
+
+The artwork itself may be marked **pending** during the text-development phase. Such an item is an approved text-stage learning note, not a fully published visual learning note.
+
+### Extended note
+
+Use additional material only when it improves learning:
+- multiple linked visuals;
+- a worked walkthrough or before/after example;
+- common mistakes and recovery;
+- a short exercise, answer or self-check;
+- optional deeper explanation;
+- source notes, glossary links or dated companion material.
+
+Do not force every possible section onto every page. The learner need determines the format.
+
+## 7. Narration length and editorial standard
+
+There is no mandatory word count. A provisional planning range of approximately **200–500 words** may help estimate a typical note, but it is guidance rather than a publication rule. A simple concept may need much less; a difficult topic may need more or a sequence of notes.
+
+Narration is sufficient when a beginner can:
+- state the central idea in their own words;
+- interpret the visual and explain the important relationships;
+- understand the worked example;
+- identify the main limitation or relevant human responsibility;
+- apply the idea to a comparable but unfamiliar situation.
+
+Use simple international English, short purposeful paragraphs and meaningful headings. Explain jargon at first use. Prefer concrete examples to abstract exposition. Avoid padding, repeated conclusions, hype, unqualified claims and unexplained provider-specific terminology.
+
+Do not remove necessary nuance merely to meet a word target. “Just enough text” means no unnecessary text—not an incomplete explanation.
+
+## 8. One visual or a sequence? Splitting rules
+
+The default is **one principal visual composition per learning note**, not necessarily one isolated diagram or one panel. A composition may contain a coherent sequence of panels when the panels jointly teach one learning objective.
+
+Use one composition when:
+- there is one dominant learner outcome;
+- the main relationships can be shown in one coherent reading path;
+- the visual remains legible at mobile and print size;
+- the panels depend on one another to explain the same concept.
+
+Use a linked visual sequence (e.g. Part I / Part II) when:
+- a single composition would be overcrowded or illegible;
+- the topic has genuinely distinct stages or levels of explanation;
+- each visual has a clear role in the same learning progression;
+- splitting improves comprehension rather than simply increasing page count.
+
+Create separate topic notes when:
+- there are distinct learner outcomes;
+- the concepts have different prerequisites or can be learned independently;
+- combining them would blur conceptual boundaries;
+- each deserves independent navigation, review or reuse.
+
+Do not split merely to satisfy an image quota, page count or aesthetic preference. Do not compress a complex concept into one visual if that sacrifices accuracy or comprehension. A sequence must have explicit order, shared terminology and a clear transition.
+
+## 9. Reading experience and publishing surface
+
+The preferred reader experience is a topic page that presents:
+1. topic title, ID and module context;
+2. learning promise / outcome;
+3. principal artwork or ordered visual sequence, when available;
+4. concise narration placed immediately alongside or below the relevant visual;
+5. practical example, limitation and takeaway in a natural reading flow;
+6. sources and review information where appropriate;
+7. links to prerequisites, related notes, previous and next topics.
+
+The artwork should be prominent, but the page must remain useful and understandable if images are unavailable, slow to load or inaccessible. Provide meaningful alt text or an equivalent text description. Do not put essential explanation exclusively inside an image.
+
+Design mobile-first readability and test the actual rendered page. The 16:9 landscape artwork remains the working visual default, not an excuse for tiny lettering.
+
+## 10. Content and artwork lifecycle
+
+Use separate but linked states so that delaying artwork does not block curriculum or text work.
+
+### Topic/content status
+**Candidate → Briefed → Narration drafted → Architecture reviewed → SME reviewed → Beginner reviewed → Text approved → Published → Needs review → Superseded**
+
+### Artwork status
+**Not planned → Visual plan drafted → Visual plan approved → Queued → Generated → Alignment review → Approved → Superseded**
+
+A topic may have **Text approved — artwork pending**. It must not be represented as a complete illustrated publication until artwork and combined-note audits pass.
+
+### Production sequence
+
+1. Validate topic need, outcome, prerequisites and boundaries.
+2. Develop complete first-principles narration and worked example.
+3. Review evidence, risks and responsible-use content.
+4. Review dependencies, gaps and redundancy across the curriculum.
+5. Conduct SME and beginner-comprehension reviews.
+6. Approve the text.
+7. Create and approve visual teaching plan and visual-to-narration map.
+8. Freeze the artwork-ready production brief.
+9. Queue artwork for the final artwork-production phase.
+10. Generate artwork in controlled batches only after the relevant content set is final.
+11. Audit visual accuracy, legibility, accessibility and narration alignment.
+12. Integrate, validate navigation/assets/references and approve publication.
+
+If later artwork or learner testing exposes a conceptual defect, reopen the relevant content; approval is not a ban on correction.
+
+## 11. Quality gates
+
+A note must pass all applicable gates:
+
+1. **Purpose:** unique learner need and observable outcome.
+2. **Accuracy:** correct, evidence-supported and appropriately qualified.
+3. **Completeness:** sufficient explanation for independent beginner understanding.
+4. **Sequence:** prerequisites and next steps are clear; no hidden dependency.
+5. **Clarity:** plain language, defined terms and no avoidable ambiguity.
+6. **Practical transfer:** a credible work example and a route to application.
+7. **Responsible use:** relevant privacy, security, fairness, rights, consent and accountability boundaries.
+8. **Visual teachability:** the concept has a clear visual rationale and feasible reading path.
+9. **Text–visual alignment:** planned before production and checked again against the final artwork.
+10. **Accessibility:** legible, responsive, non-colour-dependent and accompanied by text alternatives.
+11. **Evidence:** citations are real, traceable and current where needed.
+12. **Integration:** correct topic IDs, assets, links, navigation and status.
+
+The reviewer roles remain independent: subject-matter expert, beginner educator/instructional designer, visual storytelling/art direction, editorial/accessibility and repository/integration. One reviewer should not be treated as a substitute for all others.
+
+## 12. Artwork cost and production controls
+
+To protect image-generation budget:
+- no artwork generation during curriculum architecture, narration drafting or text review;
+- do not generate speculative alternatives before the visual brief is approved;
+- use text descriptions, rough layouts or simple non-generative diagrams to test visual logic;
+- batch approved briefs by style and production requirements where practical;
+- use a controlled reference set and prompt template;
+- generate only the agreed number of visuals;
+- record rejected/revised assets and the reason, to prevent repeating avoidable errors;
+- reserve regeneration for a documented defect or material improvement, not minor subjective variation;
+- keep final artwork review and alignment as mandatory gates.
+
+The production brief should be sufficiently complete that image generation is an execution step, not a substitute for unresolved instructional design.
+
+## 13. Relationship to the workbook and wider ecosystem
+
+The **Visual Learning Note collection** is the content source. The website is its discoverable, continuously improvable reader surface. The **Visual Workbook** is a curated, sequenced and versioned edition assembled from approved notes, with appropriate introductions, exercises, learning routes and capstone material.
+
+The workbook should not be assembled until:
+- the topic inventory and dependencies are sufficiently stable;
+- representative notes establish appropriate depth and format;
+- narration and visual teaching plans are approved;
+- the reader experience has been tested;
+- the content set has passed curriculum-level gap and redundancy review.
+
+Field Notes may contain dated tool demonstrations, changing capabilities, experiments and current examples. They should link back to evergreen VLNs rather than duplicate their foundations.
+
+## 14. Decisions and open questions
+
+### Pass 05 recommended working decisions
+- Adopt Visual Learning Note (VLN) as the core learning and publishing unit.
+- Separate topic, learning note, artwork asset, reader page and workbook edition.
+- Defer all artwork generation until the content set and visual briefs are finalised and approved.
+- Require visual teaching intent and a visual-to-narration map during text development.
+- Make narration independently sufficient to teach the topic, while avoiding duplication of the visual.
+- Use one principal visual composition by default; permit linked sequences when pedagogically justified.
+- Use no rigid narration word count; 200–500 words is a provisional planning range only.
+- Distinguish text approval from final illustrated publication approval.
+- Require a post-generation artwork–narration alignment audit.
+- Keep the workbook as a later compilation of approved learning notes.
+- Preserve the eight-module and 44-topic architecture as a working baseline; Pass 05 does not approve final page counts or publication splits.
+
+### Still open for later passes
+- Exact reader-page implementation and platform.
+- Final visual identity, recurring characters and artwork reference set.
+- Exact narration layout and typography.
+- Whether a particular topic needs one visual or a sequence (decided during its blueprint).
+- Formal content licence and reuse terms.
+- Pilot audience, feedback tool and release cadence.
+
+## 15. Next recommended passes
+
+- **Pass 06 — Artwork and Narration Design System:** turn this architecture into concrete editorial standards, narration patterns, visual grammar, design rules, prompt templates and text-to-visual mapping conventions. No image generation.
+- **Pass 07 — Publishing Platform, Reader Experience and Repository Architecture:** design the minimum viable reader experience and source-of-truth file model, retaining a minimal repository.
+- **Pass 08 — Content Production Workflow and Governance:** establish templates, status controls, review records, approval gates and batch management.
+- **Pass 09 — Representative Topic Selection and Text-First Prototype Briefs:** develop selected topics in full text and visual-plan form; continue to defer artwork.
+
+---
+
+**Pass 05 conclusion:** The project now has a defined learning unit and a cost-conscious production model. It can develop, review and approve the full instructional content before spending on artwork, while preserving visual intent from the start. The workbook is a later product assembled from this governed collection—not the unit around which every early decision must be forced.

@@ -17,7 +17,7 @@ A global, open-access learning project by Ankit Rathi.
 2. Working with AI — Field Notes.
 3. AI Work Transformation Library.
 
-Pass 04 validates the eight-module architecture as a working baseline and defines 44 candidate topics (WAI-001–WAI-044). Pass 05 defines the Visual Learning Note publishing unit and a text-first, artwork-last production model. Neither the topic count nor publication split is final; both remain subject to blueprinting and learner testing.
+Pass 04 validates the eight-module architecture as a working baseline and defines 44 candidate topics (WAI-001–WAI-044). Pass 05 defines the Visual Learning Note publishing unit and a text-first, artwork-last production model. Pass 06 establishes narration standards, visual grammar, visual-to-narration mapping, artwork briefs and quality gates. Neither the topic count nor publication split is final; both remain subject to blueprinting and learner testing.
 
 ## Publishing model
 The core publishing unit is the **Visual Learning Note (VLN)**: a self-contained topic with complete concise narration, a defined visual teaching plan, practical relevance and appropriate safeguards. Artwork generation is deliberately deferred until the content and artwork-ready briefs are finalised. The workbook will be compiled later from approved notes.

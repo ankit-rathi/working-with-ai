@@ -2454,3 +2454,565 @@ These are not blockers to content blueprinting. They are blockers only to finali
 **Pass 08 — Content Production Workflow and Governance:** define the operational workflow from topic selection through narration, visual plan, review, artwork brief, artwork approval, reader-page readiness and publication. Establish minimum records, decision ownership, status transitions, change control, batch planning and release evidence. Keep the workflow compatible with the four-file root and proposed static-site architecture.
 
 **Pass 07 conclusion:** The project now has a coherent publishing architecture: repository-held Markdown source, a static generated reader, stable note identities, responsive accessible note pages, module-led navigation, explicit publication gates and a pilot-first implementation path. The architecture is ready for production-governance design; the website itself has not yet been implemented.
+
+
+# Pass 08 — Content Production Workflow and Governance
+
+**Status:** Production governance architecture completed. This defines the operating model; it does not mean topic production, artwork generation or website implementation has begun.
+
+## 1. Purpose and governing rule
+
+Pass 08 converts the learning and publishing architecture into a controlled production system. It governs the journey from a validated learner need to a published, maintained Visual Learning Note (VLN).
+
+The governing rule is:
+
+**No downstream production stage may silently make an unresolved upstream instructional decision.**
+
+A prompt cannot resolve an unclear concept. An image cannot validate its own accuracy. A polished page cannot compensate for missing narration, weak prerequisites or unsupported evidence. AI-assisted work is always subject to human review and recorded approval.
+
+Production should be evidence-led, staged, reversible where practical, economical with artwork generation and small enough to be operated by the author and a limited number of reviewers.
+
+## 2. The production object model
+
+Keep these objects distinct:
+
+1. **Curriculum topic:** learner need, outcome, scope, prerequisites, capability/task links and WAI ID.
+2. **VLN content:** approved narration, example, limitations, practice and sources.
+3. **Visual teaching plan:** visual purpose, chosen form, composition, reading path, exact labels and visual-to-narration map.
+4. **Artwork brief:** frozen instructions and exact content supplied to the image-generation account.
+5. **Artwork asset:** generated candidate, then reviewed and approved image version.
+6. **Reader publication:** assembled note page with metadata, navigation, accessibility and release status.
+7. **Release:** a curated set of approved reader publications with version and change record.
+
+These are related records, not necessarily seven separate files. The repository should remain minimal and consolidate records in the canonical note source until scale or maintenance justifies separation.
+
+## 3. End-to-end production workflow and stage gates
+
+### Stage 0 — Portfolio and topic selection
+
+**Purpose:** choose the next topic for a reason, not simply because it is next in a list.
+
+Required inputs:
+- candidate WAI topic and module;
+- capability and task-family traceability;
+- prerequisites and adjacent topics;
+- intended learner and work context;
+- evidence availability and likely volatility;
+- production effort and pilot value.
+
+Gate 0 — **Topic authorised**
+- learner need is real and in scope;
+- outcome can be observed;
+- topic boundary and dependencies are sufficiently clear;
+- no unresolved duplicate or better placement;
+- a representative example can be taught safely;
+- priority and intended release are recorded.
+
+A topic may be deferred, merged, split or retired. The 44-topic inventory is not a production quota.
+
+### Stage 1 — Topic blueprint and evidence
+
+Create or update the topic blueprint:
+- WAI ID, title, module and status;
+- learner need and observable outcome;
+- prerequisites, related topics and boundaries;
+- capability and task-family links;
+- core message and key terms;
+- likely misconceptions and failure modes;
+- relevant work contexts;
+- evidence and source list;
+- proposed practice/assessment;
+- volatility classification: evergreen, periodically reviewed or time-sensitive.
+
+Evidence gate:
+- primary claims are supported by traceable sources;
+- sources are authoritative enough for the claim;
+- evidence date and limitations are recorded;
+- platform-specific claims are not generalised to all AI systems;
+- examples are clearly identified as illustrative or evidence-backed;
+- no fabricated source, metric, quotation, case or capability.
+
+Gate 1 — **Blueprint approved** by the learning architect, with SME input where required.
+
+### Stage 2 — Narration drafting
+
+Draft complete beginner-facing narration using the Pass 06 standard:
+- orient the learner;
+- explain from first principles;
+- interpret the mechanism or relationship;
+- apply it to a concrete work situation;
+- qualify uncertainty, limitations and human responsibilities;
+- retain a useful takeaway.
+
+Include, where relevant:
+- practical example;
+- common mistake or failure case;
+- responsible-use checkpoint;
+- practice/reflection;
+- citations and source notes.
+
+Narration must independently teach the complete concept. It must not depend on the future image to explain a critical relationship, definition, exception or safeguard.
+
+Gate 2 — **Narration ready for review**
+- learner outcome is addressed;
+- no conceptual gaps or unexplained terms;
+- claims and examples are evidenced or labelled appropriately;
+- limitations and non-use conditions are clear;
+- language is accessible and non-patronising;
+- scope and prerequisites remain consistent.
+
+### Stage 3 — Architecture and editorial review
+
+Review the note in relation to the curriculum, not in isolation:
+- prerequisite readiness;
+- dependency direction;
+- overlap with neighbouring topics;
+- scope creep and missing concepts;
+- consistent terminology;
+- appropriate level and cognitive load;
+- cross-context representation;
+- placement in module and learning sequence.
+
+Gate 3 — **Architecture cleared**. If a topic boundary or dependency changes, update the inventory and affected notes before visual planning.
+
+### Stage 4 — Independent content reviews
+
+Apply distinct review lenses. A reviewer can perform more than one role, but must record each judgement separately.
+
+**Subject-matter review**
+- conceptual and technical accuracy;
+- claims, source quality and uncertainty;
+- examples and edge cases;
+- correct distinctions and limitations;
+- safety and responsibility.
+
+**Beginner educator / instructional design review**
+- learner need and outcome are clear;
+- explanation builds from known to unfamiliar;
+- cognitive load and sequencing are appropriate;
+- terms, examples and practice support transfer;
+- misconceptions are anticipated;
+- the note can be understood without the artwork.
+
+**Editorial review**
+- simple international English;
+- spelling, grammar and terminology;
+- consistency, tone and readability;
+- no hype, false certainty or avoidable repetition.
+
+Gate 4 — **Text approved**. Any material change after approval reopens the affected reviews. Text approval does not mean artwork or publication approval.
+
+### Stage 5 — Visual teaching plan
+
+Only after narration is approved, specify:
+- one dominant visual teaching purpose;
+- what the learner should understand at a glance;
+- visual form and why it suits the concept;
+- composition and reading order;
+- essential people, objects, stages, relationships and boundaries;
+- exact labels and spelling;
+- what must not be implied;
+- density, legibility and accessibility;
+- one composition or justified sequence;
+- complete visual-to-narration map.
+
+Test the visual logic with a written layout description or rough non-generative sketch. This is cheaper than discovering an instructional problem after image generation.
+
+Gate 5 — **Visual plan approved** by learning architect and visual storytelling reviewer.
+
+### Stage 6 — Artwork-ready brief and generation hand-off
+
+Compile the approved visual plan into a self-contained brief. Include:
+- WAI ID and approved title;
+- narration and visual-plan versions;
+- central message and learning outcome;
+- composition and reading path;
+- exact labels, text, numbers and relationships;
+- visual style and reference-artwork IDs;
+- palette/line guidance;
+- explicit exclusions and prohibited implications;
+- aspect ratio and output requirements;
+- accessibility/alt-text intent;
+- acceptance criteria.
+
+The brief must not ask the image model to invent instructional content, write essential paragraphs, choose between unresolved concepts or infer exact labels.
+
+**Freeze point:** once the artwork brief is approved, record its version. Changes to content, exact wording, composition or labels require a revised brief and a new version. A prompt generated from the brief is a delivery instrument, not the source of truth.
+
+Gate 6 — **Artwork authorised**. Only approved briefs enter an artwork batch.
+
+### Stage 7 — Artwork generation and candidate intake
+
+Artwork may be generated in a separate account or tool. The repository remains the canonical record.
+
+For each generation:
+- use the approved prompt package and reference artwork;
+- generate only the authorised WAI ID/version;
+- retain the unmodified candidate for review;
+- record tool/model and generation date where available;
+- do not treat model output as approved;
+- inspect exact text, numbers, arrows, labels, relationships and cropping;
+- do not publish or replace an approved asset directly from the generation account.
+
+Candidate filenames should be unambiguous, e.g. `wai-001-what-is-artificial-intelligence-v01-candidate-01.png`. After approval, use a clean canonical asset name and retain the decision/version record. Do not use ambiguous `final-final` naming.
+
+### Stage 8 — Artwork and visual teaching review
+
+Review against the approved brief and author-approved references, not against vague stylistic preference alone.
+
+**Visual storytelling review**
+- one clear entry point and reading path;
+- composition supports the learning objective;
+- hierarchy and whitespace are appropriate;
+- visual grammar is consistent and meaningful;
+- no decorative clutter or generic infographic drift;
+- concept-led variation is retained where useful.
+
+**Artwork accuracy review**
+- exact labels and spelling;
+- arrows, sequence, causality, boundaries and roles are correct;
+- no invented detail or unsupported claim;
+- no contradiction with narration;
+- no misleading metaphor or oversimplification;
+- all essential text is legible and uncropped.
+
+**Accessibility review**
+- mobile and print legibility;
+- contrast and non-colour cues;
+- meaningful alt text/text equivalent;
+- diagram reading order;
+- essential content also exists in narration.
+
+Gate 8 — **Artwork approved / revise / reject**. Visual attractiveness cannot compensate for a critical instructional defect.
+
+### Stage 9 — Combined VLN alignment
+
+Review approved narration, visual plan, artwork and map together:
+- image and narration agree on terms, examples and conclusions;
+- narration adds necessary nuance without mechanically describing the image;
+- no essential concept is missing from both channels;
+- limitations and human responsibility are retained;
+- learner can explain and apply the central idea;
+- all defects have an owner and disposition.
+
+Any material change to narration or artwork reopens alignment review. Gate 9 — **Combined note approved**.
+
+### Stage 10 — Reader-page integration and publication readiness
+
+Assemble the reader page from canonical Markdown and approved assets. Verify:
+- front matter and stable WAI ID;
+- title, module and sequence;
+- publication status and content/artwork versions;
+- outcome, prerequisites and related links;
+- image path, alt text and responsive rendering;
+- narration, practice, limitations and references;
+- previous/next and module navigation;
+- no draft or unapproved content in public indexes;
+- page works on phone, desktop, keyboard and print;
+- no broken links, missing assets or malformed metadata.
+
+Gate 10 — **Publication ready**. Author/editorial owner records final approval and intended release.
+
+### Stage 11 — Release and post-publication maintenance
+
+Release record contains:
+- release identifier and date;
+- included WAI IDs and note versions;
+- material changes;
+- known limitations or deferred items;
+- review/approval record;
+- links to the published route.
+
+After release:
+- accept correction reports;
+- triage factual, safety, accessibility and broken-link issues promptly;
+- review volatile claims on their recorded schedule;
+- preserve stable URLs;
+- record material revisions;
+- supersede or redirect outdated notes rather than silently deleting shared pages.
+
+Gate 11 — **Released and monitored**.
+
+## 4. State model: content, artwork and publication are separate
+
+Do not use one status field to represent the whole production process.
+
+### Content status
+Candidate → Blueprint approved → Narration drafted → Architecture reviewed → SME reviewed → Beginner reviewed → Text approved → Needs review → Superseded.
+
+### Artwork status
+Not planned → Visual plan drafted → Visual plan approved → Brief approved → Queued → Candidate generated → Alignment review → Approved → Needs revision → Superseded.
+
+### Publication status
+Not prepared → Integration review → Publication ready → Published → Unlisted / Archived / Superseded.
+
+A note may therefore be:
+- **Text approved / artwork pending / unpublished**;
+- **Text approved / artwork approved / integration pending**;
+- **Published / needs content review**.
+
+These are legitimate states, not inconsistencies. Public visibility is controlled only by publication status. No unfinished state should accidentally enter the public site.
+
+## 5. Roles, ownership and approval authority
+
+| Role | Accountable contribution |
+|---|---|
+| Author / learning architect | Scope, learning outcomes, sequence, final editorial decisions and release approval |
+| Subject-matter reviewer | Technical correctness, evidence, uncertainty and domain limitations |
+| Beginner educator | Comprehension, prerequisites, teaching depth and practice |
+| Visual storytelling director | Visual form, composition, hierarchy, visual consistency and visual teaching |
+| Editorial reviewer | Language, terminology, spelling and consistency |
+| Accessibility reviewer | Legibility, contrast, reading order and text alternatives |
+| Integration / publishing reviewer | Metadata, asset paths, links, build, navigation and release checks |
+
+For a small author-led project, one person may fulfil multiple roles. However, self-review should still use separate checklists and a deliberate second review pass. For high-impact, disputed or technically complex material, seek an independent qualified reviewer rather than relying solely on AI review.
+
+**Final approval authority remains with the author/editorial owner.** An AI model, image-generation account, automated checker or external contributor cannot approve publication.
+
+## 6. Cross-account artwork production protocol
+
+The author may use a different ChatGPT account or image-generation tool to create artwork. This does not change the content governance or source-of-truth model.
+
+### What must travel from the repository to the generation account
+
+For each artwork batch, provide a controlled **Artwork Production Package** containing:
+
+1. Project visual identity and non-negotiable style rules from Pass 06.
+2. The small author-approved reference-artwork set, with each reference's purpose.
+3. One approved artwork-ready brief per WAI ID.
+4. Exact labels/text supplied separately for proofreading.
+5. Aspect ratio and output requirements.
+6. Prompt assembled from the brief.
+7. Candidate naming and version instructions.
+8. Acceptance checklist and explicit instruction that generation is not approval.
+
+The generation account should receive only the files and reference images needed for that batch. Do not assume it can access a private repository, previous chat history or reference images from another account. Attach or otherwise supply the actual reference images and approved brief.
+
+### Reference artwork governance
+
+A reference set should be small and curated, not a large folder of mixed-quality images. Assign each reference a specific role:
+- overall visual identity;
+- hand lettering and typography;
+- line/pencil/fineliner character;
+- palette and paper treatment;
+- composition or page hierarchy.
+
+A single image may serve more than one role, but state what it is authoritative for. A visually attractive page is not automatically the best reference for every dimension.
+
+The author approves references after comparison across more than one candidate. Record reference ID, version, purpose and approval. Do not use unapproved generated candidates as style references; that creates drift and circular validation.
+
+### Cross-account hand-off loop
+
+Repository-approved narration and visual plan → frozen artwork brief → prompt/reference package → external generation → candidate returned to repository → manual review → revise or approve → alignment review → canonical asset committed.
+
+The external account is a production tool, not a second source of truth. Never allow the generation account to make unrecorded changes to approved text or labels.
+
+## 7. When artwork generation may begin
+
+Separate three milestones:
+
+### Milestone A — Controlled visual experiments may begin
+
+This can happen **before all 44 topics are complete**, once:
+- Pass 06 style direction is accepted as the working baseline;
+- a small number of representative topics have approved narration and visual plans;
+- their artwork-ready briefs are complete;
+- reference candidates can be compared without pretending the visual system is final.
+
+The purpose is to test style, composition, text legibility and consistency. These are experiments, not production artwork.
+
+### Milestone B — Reference artwork and visual system approved
+
+After controlled experiments:
+- compare candidate artwork against the Pass 06 principles;
+- choose a small reference set;
+- define the purpose of each reference;
+- settle only the visual conventions that have proven useful;
+- record known limits and prompt instructions;
+- approve a reusable prompt package.
+
+This is the point at which a repeatable cross-account artwork process exists.
+
+### Milestone C — Production artwork batch authorised
+
+Begin production artwork for a topic or batch only when:
+- the relevant content set and topic boundaries are stable enough for the release;
+- narration is text approved;
+- visual teaching plan and map are approved;
+- artwork brief is frozen;
+- reference set and prompt package are approved;
+- exact labels are supplied;
+- reviewer capacity and asset-return process are ready.
+
+**The entire 44-topic curriculum does not need to be written before generating a first production batch.** A coherent pilot subset can be authorised once its own dependencies and content are stable. But avoid producing large quantities of artwork while the curriculum, narration or visual grammar is still changing.
+
+### Recommended practical sequence
+
+1. Select a small, varied visual prototype set after Pass 09.
+2. Finalise their narration and visual plans.
+3. Create controlled candidate artwork in the separate account.
+4. Review the candidates and approve reference artwork.
+5. Freeze the cross-account production package.
+6. Start a small production batch for the pilot notes.
+7. Expand only after the first batch passes combined-note and reader testing.
+
+This allows useful early learning without prematurely committing the project to a weak or inconsistent visual identity.
+
+## 8. Batch management and production economics
+
+Batch only notes that have passed the same upstream gates. Do not batch unfinished briefs merely to save time.
+
+For each batch, track:
+- batch ID and included WAI IDs;
+- content/brief versions;
+- reference-set version;
+- prompt-package version;
+- generation account/tool and date;
+- candidate count and selected candidate;
+- defects and revisions;
+- approval status;
+- final asset paths.
+
+Use a batch review to detect systemic drift, such as inconsistent lettering, altered palette, overuse of boxes or repeated composition. Correct the shared prompt/reference package when the defect is systematic; correct the individual brief when the defect is topic-specific.
+
+Regeneration is justified when a defect materially affects teaching, accuracy, legibility, accessibility or identity. Avoid expensive subjective micro-adjustments that do not improve learner outcomes.
+
+## 9. Change control and defect severity
+
+### Change classes
+
+- **Editorial correction:** spelling, punctuation or clarity without changing meaning. Update version/history as required; recheck artwork if labels are affected.
+- **Instructional change:** altered explanation, example, limitation or learning emphasis. Reopen relevant SME/beginner and alignment reviews.
+- **Architectural change:** changed outcome, prerequisite, topic boundary or sequence. Reopen dependency and curriculum review; update affected notes.
+- **Visual change:** composition, label, relationship, palette or asset revision. Reopen visual and alignment review.
+- **Publication change:** URL, metadata, navigation, release or status. Reopen integration validation and preserve redirects where required.
+
+### Severity
+
+- **Critical:** wrong concept, unsafe guidance, privacy/security failure, materially misleading diagram, fabricated evidence, serious accessibility barrier or broken dependency. Block publication or withdraw/patch urgently.
+- **Major:** significant comprehension, evidence, navigation or visual defect. Block release until fixed.
+- **Minor:** non-material editorial or cosmetic issue. May be scheduled, but never leave spelling errors in artwork labels or defects that undermine trust.
+
+Every defect needs a description, severity, owner, decision and closure evidence. Do not mark a defect closed merely because a new image was generated; inspect the replacement.
+
+## 10. Review records and minimum documentation
+
+Do not create a large bureaucracy. The minimum record should be held in the canonical topic file or a small release/batch record when it genuinely needs independent tracking.
+
+For each note, retain:
+- WAI ID and current content status;
+- content/narration version;
+- blueprint and source references;
+- architecture, SME, beginner and editorial decisions;
+- visual-plan and brief versions;
+- reference-set version;
+- artwork status/version and asset path;
+- alignment/accessibility decision;
+- publication status, URL and release;
+- reviewer/approver and dates;
+- unresolved defects or explicit none;
+- material change history and next review date where applicable.
+
+A concise review record is sufficient: reviewer role, date, Pass/Revise/Fail, material findings, required action and closure. Avoid storing verbose AI conversation transcripts as approval evidence. Store decisions and evidence, not every intermediate prompt.
+
+## 11. Repository implementation implications
+
+Pass 08 does not require adding new root files. Preserve:
+- README.md — navigation and current status;
+- PROJECT.md — durable governance and decisions;
+- RESEARCH.md — evidence, curriculum and detailed pass architecture;
+- .gitignore — local exclusions.
+
+When the topic collection is implemented, use its front matter and body for the canonical content record. Add a separate batch or release file only when it supports multiple notes or a real operational hand-off. Do not create one file per reviewer or one folder per workflow stage.
+
+Suggested metadata additions when the Jekyll implementation begins:
+- `content_status`;
+- `artwork_status`;
+- `publication_status`;
+- `content_version`;
+- `artwork_version`;
+- `visual_plan_version`;
+- `artwork_brief_version`;
+- `reference_set_version`;
+- `reviewed_on`;
+- `next_review_on` where a review interval is justified.
+
+Keep the public site from rendering internal reviewer notes, draft prompts or unpublished assets.
+
+## 12. Governance metrics and improvement loop
+
+Do not measure success by pages or images produced alone. Track a small set of quality and flow indicators:
+- first-pass review outcomes by gate;
+- recurring defect categories;
+- number of artwork regenerations caused by brief ambiguity versus generation defects;
+- time from approved narration to approved note;
+- percentage of notes with traceable evidence and complete metadata;
+- learner comprehension and ability to transfer the idea;
+- accessibility and navigation defects found in testing;
+- corrections reported after publication.
+
+Use these to improve the process, not to pressure reviewers into passing weak material. A high revision rate can indicate a useful quality gate rather than poor performance. Establish a pilot baseline before setting targets.
+
+## 13. Artwork readiness decision for this project
+
+**Current decision: not yet authorised for production artwork.**
+
+Passes 05–08 establish the architecture and governance needed to prepare artwork. They do not yet provide:
+- a representative set of fully approved topic narrations;
+- approved visual teaching plans and frozen artwork briefs for that set;
+- a tested and author-approved reference-artwork set;
+- a validated cross-account prompt/reference package.
+
+The next content pass should prepare a representative prototype set and its text-first briefs. Controlled visual experiments can start as soon as those individual briefs pass the gates above. Production batches can start after the reference set and package are approved. There is no need to wait for every topic in the whole curriculum.
+
+## 14. Reuse in From Data To Decisions — Data & AI Visual Handbook
+
+The transferable asset is the **production governance system**, not the Working with AI curriculum or visual identity.
+
+Reusable best practices:
+- source-of-truth separation between topic, narration, visual plan, brief, artwork and reader page;
+- text-first approval before artwork;
+- stable IDs and explicit versions/statuses;
+- visual-to-narration mapping;
+- small author-approved reference set with purpose labels;
+- cross-account artwork hand-off package;
+- independent SME, beginner, visual, editorial and accessibility reviews;
+- critical-defect rules and change control;
+- controlled batches and candidate/approved asset distinction;
+- combined-note alignment and publication checks;
+- pilot feedback and process improvement.
+
+Do not copy:
+- WAI IDs, topic/module structure or curriculum;
+- Working with AI audience and product positioning;
+- its exact note/page template without testing against the handbook;
+- its visual reference artwork, character system, palette or brand;
+- its reader navigation and publishing cadence.
+
+For the Data & AI Visual Handbook, adapt the governance to its own first-principles data/AI curriculum, 16:9 sketch-note format, page architecture, author-approved artwork references and narration model. The process should be reused only after this project has been exercised through a real pilot and revised based on evidence. Create a separate cross-project standard later, rather than copying a process that has not yet been validated in practice.
+
+## 15. Pass 08 decisions and next steps
+
+### Working decisions
+- Adopt the staged workflow and explicit gates.
+- Keep content, artwork and publication statuses separate.
+- Author/editorial owner retains final approval.
+- No artwork generation from unapproved narration or visual plans.
+- External generation accounts are permitted; repository remains source of truth.
+- Artwork briefs and reference packages are versioned and self-contained.
+- Use small controlled prototype and production batches.
+- Maintain concise decision and defect records, not verbose process bureaucracy.
+- Keep four root files; defer additional workflow files until real implementation needs them.
+- Reuse the governance method in the Data & AI Visual Handbook only after pilot validation, adapting its content and visual identity.
+
+### Immediate next steps
+1. Pass 09 — select a representative set of topics across different learning purposes and work contexts.
+2. Complete topic blueprints, narration, visual teaching plans and visual-to-narration maps for that set.
+3. Run text-first SME, beginner, architecture and editorial reviews.
+4. Freeze artwork-ready briefs.
+5. Start controlled visual experiments in the separate generation account.
+6. Approve a reference set and cross-account prompt package.
+7. Authorise the first small production batch.
+8. Test the combined notes in the reader prototype and refine the governance based on evidence.
+
+**Pass 08 conclusion:** The project now has an end-to-end, gated production operating model, explicit human approval ownership, a separate-account artwork hand-off protocol, version and defect controls, batch governance and a clear readiness path. The next milestone is a representative text-first prototype—not mass artwork generation.

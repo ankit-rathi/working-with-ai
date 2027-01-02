@@ -71,7 +71,7 @@ def check_topic_files():
         for section in REQUIRED_TOPIC_SECTIONS:
             if f"### {section}" not in text and f"## {section}" not in text:
                 fail(f"{path.relative_to(ROOT)}: missing required section '{section}'")
-        if "Prerequisites:" not in text:
+        if "Prerequisites:" not in text and "Prerequisite:" not in text:
             fail(f"{path.relative_to(ROOT)}: missing prerequisite metadata")
 
 def check_local_links():

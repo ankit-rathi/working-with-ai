@@ -2049,3 +2049,408 @@ These should be decided through Pass 07 and controlled prototype evaluation, not
 ---
 
 **Pass 06 conclusion:** The project now has a reusable narration standard, visual design language, visual grammar, mapping method, prompt architecture, reference governance and quality gates. It is ready to move into reader-platform and production-governance design without generating artwork.
+
+
+# Pass 07 — Publishing Platform, Reader Experience and Repository Architecture
+
+**Status:** Architecture pass completed. The platform recommendation is a working decision, not a claim that a production website has been built. No artwork has been generated and no topic content has been created in this pass.
+
+## 1. Architectural objective and governing principles
+
+The publishing platform must make approved Visual Learning Notes (VLNs) easy to discover, read, understand, revisit and share. It must support the future compilation of a workbook without turning the website into a separate content-authoring system.
+
+Governing principles:
+- **One source of truth:** each learning note is authored and maintained once; web pages, module indexes and later workbook editions are derived presentations.
+- **Content before platform:** the reader experience must serve the approved learning architecture, not dictate or distort it.
+- **Narration remains complete:** no learner should need to decode an image to understand essential concepts, limitations or responsibilities.
+- **Visual-first, not image-only:** artwork is prominent, but meaningful text, navigation and accessibility remain first-class.
+- **Progressive disclosure:** show the essential learning experience first; place optional practice, references and deeper material where useful.
+- **Mobile-first and low-friction:** support narrow screens, modest bandwidth, keyboard use and print.
+- **Open and portable:** use plain-text, version-controlled source content and standard image formats; avoid dependence on a proprietary publishing database.
+- **Maintainable by a small team:** prefer a static publishing system and simple conventions over a custom application.
+- **Evidence and status visible:** distinguish approved, published, evolving and superseded material.
+- **No premature scale:** build only the minimum platform needed to publish and test a representative pilot.
+
+## 2. Recommended platform architecture
+
+### Recommendation: static site generated from repository content
+
+Use **GitHub Pages with Jekyll** as the initial publishing platform, subject to a short technical proof before implementation. The existing GitHub repository remains the canonical content store; Jekyll generates a static reader website from Markdown, front matter, layouts and assets.
+
+Why this is the preferred starting point:
+- GitHub already hosts the project and provides version history, reviewable changes and release traceability.
+- Jekyll is supported by GitHub Pages, reducing hosting and deployment complexity.
+- Markdown and YAML are human-readable, portable and suitable for authoring with AI assistance and manual review.
+- Static pages are fast, cacheable, inexpensive to host and do not require a database or runtime application server.
+- The rendered site can later be mirrored or migrated to another static host without migrating a proprietary content database.
+
+This is a recommendation, not a commitment to a permanent vendor. Validate theme/layout flexibility, image delivery, accessibility, build reliability, URL behaviour and mobile reading in a prototype. If Jekyll creates material authoring or design constraints, reassess a different static-site generator before content volume grows.
+
+### Explicitly not recommended for the first release
+
+- A custom React/Next.js application with a backend or database.
+- A headless CMS and separate content API.
+- User accounts, profiles, comments, ratings or personalised dashboards.
+- A learning-management system with enrolment, certificates or progress tracking.
+- Complex search infrastructure or analytics dashboards.
+- Automated AI-generated publication without human review.
+
+These add maintenance, privacy, security and operational burdens before the reader experience has been validated.
+
+## 3. Reader experience and information architecture
+
+### Primary reader journeys
+
+1. **Discover:** arrive from a shared note, search result or project home; understand the purpose and choose a learning route.
+2. **Orient:** see the module, note title, expected outcome, estimated effort where validated, prerequisites and position in the sequence.
+3. **Learn:** encounter the principal artwork and complete narration in a coherent, readable sequence.
+4. **Apply:** use a worked example, reflection or practice activity when included.
+5. **Qualify:** notice limitations, responsible-use boundaries and source notes without mistaking an illustrative example for a guarantee.
+6. **Continue:** move to the next note, return to the module, follow a prerequisite or choose a related note.
+7. **Reuse:** share a stable URL, print the note or later find it in a workbook edition.
+
+### Minimum site map
+
+- **Home:** project purpose, audience, how to use the resource, current release and clear entry points.
+- **Start here:** beginner orientation, suggested learning route, how notes work and how to approach practice.
+- **Learning modules:** eight working modules, each with a short purpose, outcomes and ordered note list. The eight-module architecture remains provisional until learner testing.
+- **Visual Learning Note page:** canonical public reader page for each published note.
+- **About and editorial approach:** author, mission, evidence standards, review process, responsible AI stance and project status.
+- **Field Notes:** a future dated stream, not required for the first workbook pilot.
+- **Work Transformation Library:** a later curated collection, not required for the first workbook pilot.
+- **Release / change history:** version information and material changes, initially a simple page or section.
+
+Do not create a separate page for every topic state. Candidate, draft and review artefacts remain in the working repository and are not exposed as published reader content.
+
+### Navigation model
+
+Use three complementary navigation levels:
+- **Global:** Home, Start here, Learn, About; add Field Notes only when it has meaningful content.
+- **Learning route:** module overview and ordered notes, with progress represented as sequence rather than a user-tracking feature.
+- **Within a note:** previous, next, module overview and relevant prerequisites/related notes.
+
+The primary navigation should remain compact. Avoid deep menus, mega-menus and competing calls to action.
+
+## 4. Visual Learning Note reader-page specification
+
+The reader page is the principal product interface. Recommended order:
+
+1. **Breadcrumb / location:** Home → module → note.
+2. **Title and identity:** exact note title, WAI identifier, module and publication status where relevant.
+3. **Learning outcome:** one concise statement of what the learner should understand or be able to do.
+4. **Principal artwork:** large, responsive, uncropped, with meaningful alternative text. The image must remain readable; do not force it to fill a viewport if doing so makes text too small.
+5. **Narration:** complete, well-structured text in a comfortable reading column. On wide screens, artwork and narration may sit side-by-side only if both remain legible; the default should be a clear vertical sequence, with narration following the artwork.
+6. **In practice:** worked example or scenario, clearly marked illustrative when not evidence-backed.
+7. **Important limitation / responsible-use checkpoint:** visible near the relevant explanation, not buried in a footer.
+8. **Practice / reflection:** short activity where useful; no account required.
+9. **Sources and review metadata:** references, last reviewed date, content version and relevant tool-specific review date.
+10. **Continue learning:** previous / next note, module link, prerequisites and carefully selected related topics.
+
+Do not make the artwork and narration competing columns on mobile. Do not place essential narration inside the image. Do not require a click or hover to reveal critical safety information.
+
+### Optional components
+
+Use only when they add learning value:
+- expandable deeper explanation;
+- downloadable worksheet or print view;
+- transcript/text description for complex visual sequences;
+- short knowledge check;
+- glossary links;
+- dated companion note for a rapidly changing capability.
+
+Avoid decorative badges, excessive metadata, repeated summary boxes and unnecessary interface chrome.
+
+## 5. Responsive, accessibility and performance requirements
+
+### Responsive behaviour
+- Design for narrow phone screens first, then tablet and desktop.
+- Scale artwork proportionally; allow tap-to-open or zoom where the detail genuinely requires it.
+- Keep body text at a comfortable size and line length; avoid long full-width text lines on desktop.
+- Stack content in a predictable reading order on small screens.
+- Make navigation controls large enough to use by touch.
+- Do not use hover as the only way to access information.
+
+### Accessibility
+- Semantic heading hierarchy and landmarks.
+- Keyboard-operable navigation and visible focus.
+- Sufficient text/background contrast.
+- Meaning not conveyed by colour alone.
+- Descriptive link text rather than “click here”.
+- Alt text that communicates the educational purpose of the image; complex diagrams also need a longer text explanation in narration or an adjacent description.
+- Correct language metadata and plain international English.
+- Respect reduced-motion preferences; avoid unnecessary animation.
+- Do not rely on image text as the only source of information.
+- Check reading order when the visual and narration are presented in separate regions.
+
+Target **WCAG 2.2 AA** as the accessibility design and test benchmark. This is a project target, not a claim of certification. Include manual keyboard and screen-reader checks in addition to automated checks.
+
+### Performance and low-bandwidth use
+- Use responsive image sizing and modern web formats where supported, retaining a broadly compatible fallback.
+- Avoid loading full-resolution artwork before it is needed on long index pages.
+- Set image dimensions/aspect ratio to reduce layout shifts.
+- Keep fonts, scripts and third-party resources minimal.
+- Avoid autoplay media and heavy animation.
+- Ensure the narration and navigation remain useful if an image loads slowly or fails.
+- Offer a print-friendly view or browser print stylesheet.
+- Test on a modest mobile connection and an ordinary phone, not only a high-end desktop.
+
+Do not publish a separate low-resolution image that makes labels unreadable. Optimise file size while preserving the legibility required by the actual artwork.
+
+## 6. Canonical content model and metadata
+
+Each published VLN should have one canonical Markdown source file with YAML front matter. The rendered HTML page is generated from that source. Artwork is a separately versioned asset referenced by the note.
+
+### Minimum front matter
+
+- `id`: stable WAI identifier, e.g. WAI-001.
+- `title`: reader-facing title.
+- `module_id`: stable module identifier.
+- `module_title`: display title (or resolved from one canonical module registry).
+- `sequence`: ordering within the module.
+- `status`: controlled publication status.
+- `content_version`: version of the note content.
+- `artwork`: relative path to the approved principal image, or empty while pending.
+- `artwork_version`: approved asset version where applicable.
+- `outcome`: concise learner outcome.
+- `prerequisites`: WAI IDs, if any.
+- `related_topics`: WAI IDs, if useful.
+- `reviewed_on`: date of last substantive review.
+- `sources`: references in the note body or structured source list.
+
+Optional metadata should be added only when it supports navigation, review, accessibility, release or future compilation. Do not duplicate the full narration or artwork labels in metadata.
+
+### Controlled statuses
+
+Keep authoring status separate from public availability:
+- Authoring lifecycle remains the Pass 05 content lifecycle.
+- Public visibility is determined by an explicit publication status such as `published`, `unlisted` or `draft`.
+- Only `published` content appears in public indexes and navigation.
+- Draft and unlisted content must not accidentally enter module lists, search indexes or sitemaps.
+- Superseded content should normally redirect to its replacement or display a clear archived notice; do not silently break a previously shared URL.
+
+### Canonical identifiers and URLs
+
+- WAI IDs are stable and must never be reassigned to a different concept.
+- Use human-readable, stable note URLs derived from the ID and a concise slug, for example `/learn/wai-001-what-is-artificial-intelligence/`.
+- Once published, avoid changing URLs. If a change is unavoidable, maintain a permanent redirect.
+- A title edit does not require a new WAI ID.
+- A material new learning outcome may require a new topic ID after architecture review.
+- Keep previous/next navigation derived from module sequence, not manually duplicated in every note.
+
+### Source and review metadata
+
+Each note must retain traceable sources and the date of review. Tool-specific claims, screenshots, prices, availability and model behaviour need a last-checked date and belong in dated companion material where they are likely to change. Never imply that a review date guarantees every external system remains unchanged.
+
+## 7. Repository architecture
+
+### Preserve the minimal root
+
+Keep the current four root files:
+- `README.md`: entry point, project status and links.
+- `PROJECT.md`: product charter, publishing principles, platform decisions and governance.
+- `RESEARCH.md`: research evidence, curriculum architecture, topic inventory and pass records.
+- `.gitignore`: local and temporary exclusions.
+
+When implementation begins, add only the directories needed for actual content and site generation. Proposed target structure:
+
+```text
+working-with-ai/
+├── README.md
+├── PROJECT.md
+├── RESEARCH.md
+├── .gitignore
+├── _config.yml
+├── _layouts/
+│   ├── default.html
+│   ├── home.html
+│   ├── module.html
+│   └── note.html
+├── _includes/
+│   ├── navigation.html
+│   └── note-navigation.html
+├── _data/
+│   └── modules.yml
+├── _topics/
+│   ├── WAI-001-what-is-artificial-intelligence.md
+│   └── ...
+├── pages/
+│   ├── start-here.md
+│   ├── about.md
+│   └── ...
+├── assets/
+│   ├── artwork/
+│   │   └── ...
+│   └── css/
+│       └── ...
+└── .github/
+    └── workflows/
+        └── pages.yml
+```
+
+This is a **target architecture, not an instruction to create all folders now**. Add only files that the selected GitHub Pages/Jekyll build actually needs. Avoid adding separate directories for every production artefact, one file per review role, or duplicated HTML copies of Markdown.
+
+### Source-of-truth rules
+
+- `_topics/*.md` (or the equivalent canonical note collection) is the source of truth for note content and metadata.
+- `assets/artwork/` stores approved artwork assets; filenames are stable and versioned when a replacement is material.
+- `_data/modules.yml` should contain only module-level navigation metadata that cannot be safely derived from topic front matter. Do not duplicate all topic titles/order there if the build can derive them from notes.
+- Layouts and includes control presentation, not lesson content.
+- README is an index, not a second topic database.
+- PROJECT records durable decisions; RESEARCH records evidence and curriculum rationale.
+- Generated site output must not be manually edited or committed unless the chosen hosting/build method explicitly requires it.
+- Do not store credentials, private learner data or confidential workplace examples in the repository.
+
+### File and asset naming
+
+- Topic source: `WAI-001-what-is-artificial-intelligence.md`.
+- Artwork: `wai-001-what-is-artificial-intelligence-v01.webp` (or another approved web-friendly format); retain source/master artwork separately only if there is a clear need.
+- Use lowercase kebab-case for slugs and assets; retain the stable uppercase WAI ID in visible labels and metadata.
+- Do not overwrite an approved artwork silently. Increment version and record why the asset changed.
+- Avoid filenames such as `final-final2.png`, ambiguous dates or untracked variants.
+
+## 8. Navigation and content discovery rules
+
+- The module index is the primary curriculum map.
+- Each module page explains its purpose and outcomes before listing notes.
+- Note lists follow the validated sequence and expose prerequisites where helpful.
+- Search is not required for the first small pilot; clear module navigation and related links are sufficient.
+- Add site search when the published corpus makes navigation materially harder, not simply because the theme offers it.
+- Related-topic links must be pedagogically justified, not generated by keyword similarity alone.
+- Previous/next follows the module's approved sequence. Do not link to unpublished or superseded notes as if they were current.
+- The Start Here route should support a beginner's first visit and explain that modules are progressive but some notes can be read independently.
+
+## 9. Publication, versioning and release model
+
+### Note-level publication gate
+
+A note can be publicly published only when:
+- narration is approved and independently sufficient;
+- prerequisites and topic boundaries are validated;
+- sources and claims are checked;
+- visual plan and visual-to-narration map are approved;
+- artwork is approved, if artwork is required for the note's intended release;
+- artwork–narration alignment passes;
+- alt text / text equivalent and responsive legibility are checked;
+- page metadata, navigation and links are valid;
+- author/editorial approval is recorded.
+
+A text-approved note with artwork pending may remain in the working repository but must not be presented as a completed illustrated VLN unless the author deliberately publishes it as a clearly labelled text-only edition.
+
+### Versioning
+
+- Use a project release version for curated workbook/site releases (e.g. 0.1 pilot, 1.0 first stable edition).
+- Use note-level content versions for material revisions.
+- Use artwork versions for material visual changes.
+- Record meaningful changes and review dates.
+- Correct spelling, broken links and factual errors promptly; do not wait for a major release.
+- Preserve a change history for material teaching changes.
+- Do not change a note's stable ID merely because its title, artwork or wording changes.
+
+### Release types
+
+- **Pilot:** small representative set, explicitly labelled experimental; used to test comprehension and reader experience.
+- **Stable release:** a coherent, reviewed learning route with known coverage and release notes.
+- **Minor update:** corrections and improvements that preserve the learning architecture.
+- **Major edition:** material curriculum, sequence or learning-outcome changes.
+
+A pilot must not imply that all 44 candidate topics or all eight modules are complete.
+
+## 10. Analytics, privacy and community
+
+The first release should work without accounts, comments or collection of personal data. Do not build user tracking before there is a clear learning question and a proportionate privacy approach.
+
+If analytics are later justified:
+- collect the minimum data needed to answer a defined question;
+- prefer aggregate, privacy-preserving measures;
+- disclose analytics clearly;
+- avoid collecting sensitive information or detailed learner profiles;
+- do not use tracking as a proxy for learning.
+
+Early feedback can be gathered through voluntary, low-friction channels outside the reader page. Ask focused questions about clarity, usefulness, confusion, accessibility and real-world transfer. Do not require public comments or user accounts.
+
+Community features, submissions and contributor workflows should be considered only after editorial moderation, consent, privacy, licensing and maintenance responsibilities are defined.
+
+## 11. Technical validation and acceptance criteria
+
+Before public launch, verify:
+
+**Build and repository**
+- clean build from the main branch;
+- no broken front matter or missing assets;
+- no unpublished notes in public collections, navigation or sitemap;
+- stable, unique IDs and URLs;
+- no duplicate source-of-truth content;
+- build errors fail visibly rather than silently dropping pages.
+
+**Reader experience**
+- home, Start Here, module and note journeys work;
+- previous/next and prerequisite links resolve;
+- artwork and narration render in intended order;
+- no horizontal overflow at phone widths;
+- print output is readable;
+- image failure does not remove essential learning content.
+
+**Accessibility**
+- semantic headings and landmarks;
+- keyboard navigation and focus;
+- alt text and text equivalents;
+- contrast and non-colour cues;
+- screen-reader reading order;
+- zoom/reflow and reduced-motion checks.
+
+**Performance and security**
+- images are appropriately sized and optimised;
+- no unnecessary third-party scripts;
+- no secrets or personal data in repository history;
+- HTTPS and hosting configuration work;
+- dependency and workflow permissions are minimal.
+
+Automated checks support, but do not replace, manual reader and accessibility testing.
+
+## 12. Implementation sequence
+
+1. **Technical proof:** create a disposable or minimal prototype branch/build to verify Jekyll collection rendering, front matter, image paths, URL structure and GitHub Pages deployment. Do not restructure the main repository before this proof.
+2. **Design prototype:** build one home page, one module page and one representative note page using placeholder content or an already approved text-only sample. Do not generate artwork for this test.
+3. **Reader test:** inspect phone, tablet, desktop, print, keyboard and screen-reader paths; test with beginners.
+4. **Freeze minimum design system:** only then decide exact typography, spacing, title treatment, image sizing and navigation details.
+5. **Create production structure:** add the minimal required Jekyll configuration, layouts, content collection and asset directories on main with reviewable commits.
+6. **Migrate approved notes:** move only text-approved content and approved artwork; preserve IDs, versions, source records and status.
+7. **Pilot release:** publish a small representative route, collect structured feedback and correct material issues.
+8. **Scale deliberately:** expand modules and notes after pilot evidence; add search, Field Notes and the Transformation Library only when their content and maintenance processes are ready.
+
+Do not begin by converting all 44 candidate topics into pages. First validate the reader experience with a small, varied sample.
+
+## 13. Pass 07 decisions and unresolved questions
+
+### Working decisions
+- The VLN remains the canonical learning and publishing unit.
+- The repository remains the canonical source of truth.
+- Recommend GitHub Pages + Jekyll as the initial static publishing route, subject to a technical proof.
+- Markdown plus YAML front matter is the canonical note format.
+- Keep four existing root files; add implementation directories only when needed.
+- Separate source content, artwork assets, site layouts and rendered reader pages.
+- Use a responsive reader page with artwork prominent and complete narration available in a clear reading sequence.
+- Module navigation is primary; search can wait.
+- Stable WAI IDs and URLs; explicit status, content version, artwork version and review date.
+- No accounts or personal tracking in the first release.
+- Pilot with a small representative set before scaling.
+- Artwork generation remains deferred under the existing Pass 05/06 controls.
+
+### Decisions still open
+- Final platform after the Jekyll technical proof.
+- Exact site theme, typography, spacing, palette and responsive breakpoints.
+- Whether artwork appears above or beside narration on wide screens after user testing.
+- Final domain and hosting configuration.
+- Formal content and artwork licence.
+- Analytics and feedback provider, if any.
+- Final note count, module structure and release grouping.
+- Exact pilot topics and beginner test participants.
+- Print/download format and workbook compilation method.
+
+These are not blockers to content blueprinting. They are blockers only to finalising production UI and public release details.
+
+## 14. Next recommended pass
+
+**Pass 08 — Content Production Workflow and Governance:** define the operational workflow from topic selection through narration, visual plan, review, artwork brief, artwork approval, reader-page readiness and publication. Establish minimum records, decision ownership, status transitions, change control, batch planning and release evidence. Keep the workflow compatible with the four-file root and proposed static-site architecture.
+
+**Pass 07 conclusion:** The project now has a coherent publishing architecture: repository-held Markdown source, a static generated reader, stable note identities, responsive accessible note pages, module-led navigation, explicit publication gates and a pilot-first implementation path. The architecture is ready for production-governance design; the website itself has not yet been implemented.

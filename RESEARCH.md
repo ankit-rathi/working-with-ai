@@ -1187,21 +1187,9 @@ This preserves the strongest production discipline of the Data & AI Visual Handb
 - Detailed artwork style, recurring characters and page templates.
 - Formal reuse licence, release schedule and pilot cohort.
 
-### Next recommended pass
+### Pass 04 hand-off (historical recommendation; superseded)
 
-**Pass 05 — Representative Topic Blueprinting and Teaching-Depth Prototype.**
-
-Select a small, deliberately varied set of topics from the inventory to test the curriculum before scaling production. Recommended prototypes:
-
-- WAI-003 — Why AI Can Be Useful—and Why It Can Fail (mental model and conceptual accuracy).
-- WAI-008 — Is This Task Suitable for AI? (decision framework).
-- WAI-012 — Give AI the Right Context (communication and practical demonstration).
-- WAI-016 — Search, Research and Find Information (evidence and verification).
-- WAI-024 — Design Human–AI Handoffs (workflow and human control).
-- WAI-035 — Security, Access and Untrusted Inputs (responsible use and security).
-- WAI-040 — Measure Whether AI Actually Helps (outcomes and evaluation).
-
-For each prototype, produce the text blueprint and narration first, check prerequisites and conceptual boundaries, then conduct SME and beginner review. Do not generate artwork until those text artefacts are approved.
+Pass 04 originally recommended representative text-first prototypes as its next step. Pass 05 has since established the broader Visual Learning Note product architecture and the artwork-last production policy. The seven topics listed above remain suitable candidates for later prototyping, but the immediate next pass is **Pass 06 — Artwork and Narration Design System**.
 
 ---
 

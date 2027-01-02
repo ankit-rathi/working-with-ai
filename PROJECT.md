@@ -320,3 +320,23 @@ Use concise review records, explicit Pass/Revise/Fail decisions, defect severity
 The transferable element is the governance system: text-first approval, source-of-truth separation, stable IDs, visual-to-narration mapping, curated references, cross-account hand-off, independent reviews, batch controls and combined-note validation. Do not copy Working with AI's curriculum, IDs, audience, visual brand, references or page template. Adapt the process to the Data & AI Visual Handbook only after this project has completed and learned from a real pilot.
 
 See Pass 08 in RESEARCH.md for the full stage gates, status model, role ownership, hand-off protocol, artwork readiness criteria, defect controls and next steps.
+
+
+## 17. Representative topic prototypes and text-first development (Pass 09)
+
+Pass 09 developed a seven-topic text-first prototype package:
+- WAI-004 — Understand Work as Tasks, Not Just Job Titles.
+- WAI-008 — Is This Task Suitable for AI?
+- WAI-011 — From Vague Request to Clear Task Brief.
+- WAI-017 — Read, Summarise and Transform Documents.
+- WAI-024 — Design Human–AI Handoffs.
+- WAI-029 — Check Facts, Sources and Claims.
+- WAI-034 — Privacy, Confidentiality and Data Boundaries.
+
+The set tests different learning purposes, visual forms and work contexts across seven modules. Each prototype has a learner need, observable outcome, scope boundary, draft narration, practice, visual teaching plan, visual-to-narration map and artwork-brief draft. Their prerequisites are explicit; the seven notes are not a dependency-complete beginner course.
+
+**Approval status:** These are text-stage drafts and planning artefacts, not author-approved final copy. Independent SME review and real beginner testing remain outstanding. Artwork briefs are not frozen, and this pass does not authorise artwork generation or public release.
+
+**Next gate:** Author approval of selected narration and visual plans; revise and record versions; conduct appropriate independent review; freeze exact labels and briefs. Then begin controlled visual experiments with two or three contrasting topics, initially WAI-004, WAI-008 and WAI-024. Approve the reference-artwork set and reusable cross-account prompt package before any production batch.
+
+See [Pass 09 in RESEARCH.md](RESEARCH.md#pass-09--representative-topic-selection-and-text-first-prototype-development) for the selection rationale, complete drafts, visual maps, artwork-brief drafts, review findings and readiness decision.

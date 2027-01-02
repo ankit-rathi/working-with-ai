@@ -1504,3 +1504,548 @@ Field Notes may contain dated tool demonstrations, changing capabilities, experi
 ---
 
 **Pass 05 conclusion:** The project now has a defined learning unit and a cost-conscious production model. It can develop, review and approve the full instructional content before spending on artwork, while preserving visual intent from the start. The workbook is a later product assembled from this governed collection—not the unit around which every early decision must be forced.
+
+
+# Pass 06 — Artwork and Narration Design System
+
+**Status:** Completed; design system established as the working production standard, subject to author review and prototype validation.  
+**Artwork generation:** Not performed. All image-generation activity remains deferred until content, narration and visual briefs are finalised and approved.  
+**Purpose:** Convert the Visual Learning Note (VLN) architecture into reusable editorial, instructional, visual and production standards.
+
+## 1. Design philosophy
+
+The learning experience has two deliberately different but coordinated teaching channels:
+
+- **Narration is the complete teaching foundation.** It must explain the topic accurately and sufficiently for a motivated beginner to understand it without relying on the artwork.
+- **Artwork is the visual teaching instrument.** It makes important concepts, mechanisms, relationships, sequences, decisions, contrasts and boundaries visible.
+- **The combined note is the learning product.** The two channels must reinforce one another, with no contradiction, unexplained visual claim or unnecessary duplication.
+
+The design system follows these principles:
+
+1. **Meaning before decoration:** every visual element must support understanding, orientation or memory.
+2. **First principles before jargon:** explain what is happening and why before introducing specialist terminology.
+3. **One dominant learning purpose:** each composition has a clear teaching job.
+4. **Narrative before layout:** understand the concept and learner's reasoning path before choosing a visual form.
+5. **Completeness without padding:** include what the learner needs; remove what adds no learning value.
+6. **Consistency without sameness:** share visual grammar, typography and quality standards, but let composition follow the concept.
+7. **Human-centred and work-first:** show how AI fits into human activity, including human judgement, constraints and non-AI alternatives.
+8. **Evidence over hype:** do not imply guaranteed accuracy, productivity, autonomy or capability.
+9. **Accessibility by design:** legibility and meaning must not depend on colour, expensive devices or specialist background knowledge.
+10. **Tool agnosticism:** teach durable capabilities and principles; place volatile product-specific instructions in dated companion material.
+
+## 2. Narration design system
+
+### 2.1 Narration's job
+
+Narration should let the reader:
+- understand the central idea in their own words;
+- interpret the visual and its important relationships;
+- follow a realistic example;
+- recognise the important limitation, risk or human responsibility;
+- transfer the idea to a similar but unfamiliar work situation;
+- identify a useful next action or related topic.
+
+It should not simply read labels aloud, provide a long essay unrelated to the visual, repeat the same point in multiple headings, or rely on the artwork to supply missing conceptual explanation.
+
+### 2.2 Recommended narration architecture
+
+Use the following as a flexible editorial sequence, not mandatory visible headings:
+
+1. **Orient:** introduce the problem, question or idea the learner needs.
+2. **Explain:** develop the central concept from first principles; define necessary terms.
+3. **Interpret:** explain the important relationship, mechanism, choice or sequence represented in the visual.
+4. **Apply:** use a concrete, plausible workplace example.
+5. **Qualify:** explain limitations, exceptions, uncertainty and responsible-use boundaries that matter.
+6. **Retain:** close with a concise principle, decision rule or next action.
+
+A short note may combine stages. A complex note may need subheadings or a linked sequence. The order can change when the learning logic requires it.
+
+### 2.3 Language and voice
+
+Use:
+- simple international English and direct sentences;
+- familiar words before technical terms;
+- active voice where it clarifies who does what;
+- concrete verbs and specific examples;
+- short paragraphs with one main idea each;
+- respectful, practical and calm language;
+- consistent terms across the curriculum.
+
+Avoid:
+- unexplained acronyms and jargon;
+- exaggerated claims such as “AI always”, “AI understands everything” or “AI will replace”;
+- marketing language and provider advocacy;
+- anthropomorphism that presents AI as a person with intentions, feelings or dependable judgement;
+- false certainty and unsupported numerical claims;
+- culturally narrow assumptions about office work, infrastructure, language or authority;
+- patronising explanations and childish analogies;
+- long lists where a relationship or decision model would teach better.
+
+Use “AI system”, “model”, “tool” and “assistant” carefully and consistently. Do not use them as interchangeable labels when the distinction matters. Explain that outputs depend on system design, inputs, context, access to tools and settings when relevant. Do not imply that every AI system has the same capabilities.
+
+### 2.4 Word count and depth
+
+There is no fixed narration word count. The Pass 05 planning range of roughly 200–500 words is a useful initial estimate for many notes, not a target or limit.
+
+A narration is ready when a beginner can meet the note's learning outcome and transfer the idea. If more explanation is necessary, provide it. If the explanation is shorter without losing meaning, keep it short.
+
+For difficult topics, prefer:
+- a linked note sequence with distinct learning steps;
+- an optional “go deeper” section;
+- a worked example or annotated walkthrough;
+rather than compressing necessary explanation into dense prose.
+
+### 2.5 Examples and scenarios
+
+Every example must be:
+- clearly illustrative unless it is supported as a documented real case;
+- sufficiently contextualised to show the actual task and constraints;
+- realistic for the stated role and setting;
+- globally transferable or explicitly localised;
+- safe to share, using synthetic or public information where appropriate;
+- explicit about what the human still checks, decides or owns.
+
+Vary examples across office, education, small business, independent work, agriculture, skilled trades, care, public services, technical and creative work. Do not make every topic an office email example. Do not invent outcomes, metrics, quotations, named organisations or case-study evidence.
+
+### 2.6 Narration completeness test
+
+Before approval, ask:
+1. Can a beginner explain the core idea after reading this?
+2. Are necessary terms defined at first use?
+3. Does the explanation clarify why the concept works or matters?
+4. Can the reader interpret the planned visual without guessing?
+5. Is the example concrete enough to apply?
+6. Are material limitations and human responsibilities stated?
+7. Can the reader transfer the idea to another context?
+8. Can any paragraph or sentence be removed without reducing understanding?
+
+The narration must pass all essential comprehension questions, not merely sound polished.
+
+## 3. Artwork design system
+
+### 3.1 Intended visual identity
+
+The working visual direction is an **illustrated learning journal / hand-drawn visual explanation**, not a corporate slide deck, stock-photo presentation or generic infographic collection.
+
+Core visual characteristics:
+- landscape 16:9 as the default composition;
+- warm, lightly textured paper background;
+- natural hand lettering, legible and controlled;
+- pencil construction and fineliner definition;
+- restrained pastel accents used to group or distinguish meaning;
+- clear visual hierarchy and generous breathing space;
+- purposeful diagrams, objects, people, arrows, labels and examples;
+- a human, approachable and intellectually serious tone.
+
+The artwork should feel carefully authored, not mechanically decorated. Imperfect hand-drawn character is welcome; poor alignment, illegible text and careless execution are not.
+
+### 3.2 Consistency versus variation
+
+Keep consistent:
+- overall paper and drawing character;
+- lettering family and hierarchy;
+- line quality and restrained colour logic;
+- title treatment and topic identifier placement;
+- label conventions and arrow meaning;
+- margin discipline and legibility;
+- level of finish and instructional seriousness.
+
+Allow to vary:
+- composition and reading path;
+- number and size of panels;
+- diagrams, scenes, metaphors and representations;
+- density according to conceptual difficulty;
+- use of characters or workplace objects;
+- visual form selected for the teaching purpose.
+
+Do not force a recurring character into every note. If recurring characters are adopted later, use them to support continuity and context, not as compulsory decoration. Do not lock a final character system or exact title-box treatment until prototype review.
+
+### 3.3 Visual grammar
+
+Use the following conventions consistently when they genuinely help:
+
+| Visual device | Preferred teaching use |
+|---|---|
+| Arrows | Direction, flow, hand-off or causal sequence; label ambiguous arrows. |
+| Containers / boundaries | Scope, ownership, system or permission boundary. |
+| Side-by-side panels | Compare alternatives, before/after or human/AI roles. |
+| Numbered stages | Ordered steps; never use numbering for unordered collections. |
+| Loops | Iteration, feedback or monitoring; show what triggers another cycle. |
+| Branches | Decisions and alternative paths; label conditions and outcomes. |
+| Callouts | Explain a critical detail, exception or risk; use sparingly. |
+| Characters / scenes | Human context, role, task, environment and interaction. |
+| Examples / sample outputs | Make an abstract idea concrete; identify illustrative or synthetic content. |
+| Colour accents | Reinforce categories or emphasis, never carry meaning alone. |
+| Icons / symbols | Familiar repeated concepts; explain unfamiliar or ambiguous symbols. |
+
+Arrows must not imply causation when they only mean sequence or association. Loops must not imply that iteration guarantees improvement. A visual metaphor must be bounded where it could be taken literally.
+
+### 3.4 Composition and reading order
+
+Before selecting a layout, decide what the reader must notice first, what they should understand next and what conclusion they should reach.
+
+A composition should have:
+- one clear entry point;
+- a visible hierarchy from title to main idea to supporting detail;
+- a coherent reading path (left-to-right / top-to-bottom unless a different path is clearly signalled);
+- clear relationships between panels;
+- sufficient spacing between distinct ideas;
+- a meaningful conclusion or takeaway where the concept calls for one.
+
+Avoid multiple competing focal points, disconnected callout boxes, ornamental arrows, dense text islands and ambiguous reading order. Do not make every page a grid of equal boxes.
+
+### 3.5 Density and lettering
+
+Density must follow conceptual complexity, not a desire to fill the page.
+
+- Keep one dominant learning idea.
+- Use short labels rather than paragraphs inside the artwork.
+- Preserve enough whitespace to distinguish groups.
+- Avoid tiny handwriting, compressed annotations and low-contrast text.
+- Test the artwork at realistic phone display size and intended print size.
+- Do not shrink lettering to force excess content into one image; simplify or split the visual when necessary.
+- Ensure the title, topic ID and principal message are readable without zooming.
+
+A visually sparse page is acceptable when the concept is simple and the empty space improves focus. A complex topic may need a richer composition or a linked sequence.
+
+### 3.6 Colour, line and background
+
+Use a restrained palette with stable semantic assignments within a note. Do not impose universal colour meanings across every topic unless the curriculum formally defines them. Check contrast and provide line, shape, label or position cues so colour is never the only distinction.
+
+Keep the background quiet. Paper texture should not compete with lettering. Use line weight to distinguish structure, emphasis and detail, not to add visual noise.
+
+## 4. Selecting the right visual form
+
+Choose a visual form only after the learning objective and conceptual structure are clear.
+
+| Learning purpose | Candidate visual form |
+|---|---|
+| Explain a concept or mental model | Annotated conceptual illustration / relationship map |
+| Show how something works | Mechanism, flow or process diagram |
+| Compare options | Side-by-side comparison / decision matrix |
+| Choose an approach | Decision tree / suitability map |
+| Show collaboration | Human–AI role map / hand-off sequence |
+| Explain repeated interaction | Feedback loop / iterative cycle |
+| Teach a practical method | Numbered walkthrough / worked scenario |
+| Explain risk and control | Boundary map / threat-and-control relationship |
+| Show change over time | Timeline / before-and-after / progression |
+| Explain layered complexity | Nested model / levels / system map |
+| Teach a diagnostic approach | Symptom–check–interpretation–action sequence |
+| Show an outcome | Measurement model / baseline-to-result comparison |
+
+These are options, not prescribed templates. One note may combine forms if the reading path remains clear. Do not choose a familiar diagram merely because it is easy to generate.
+
+## 5. Narration-to-artwork alignment method
+
+Every topic must have a **Visual-to-Narration Map** before artwork generation.
+
+The map should connect:
+- the learning outcome;
+- the central message;
+- each major visual region or panel;
+- the concept or relationship shown there;
+- the narration passage that explains it;
+- any necessary text-only nuance;
+- the key limitation or human boundary;
+- the expected reading order.
+
+A simple mapping table is sufficient:
+
+| Visual region / sequence | What the reader should see | What it teaches | Narration support | Text-only nuance |
+|---|---|---|---|---|
+| Entry / context | Main situation or question | Why this topic matters | Opening / orienting passage | Scope and assumptions |
+| Main explanation | Mechanism, relationship or choice | Central learning outcome | Core explanation | Definitions and qualifications |
+| Application | Worked workplace example | How to use the idea | Practical example | Context-specific caveats |
+| Boundary / takeaway | Limitation, check or conclusion | What not to assume; what to do | Qualification and takeaway | Detailed safeguard or reference |
+
+Not every note needs four regions. Adapt the map to the composition.
+
+### Final alignment audit after artwork exists
+
+Review the actual image and approved narration together:
+1. Are all key labels, stages, arrows and boundaries accurate?
+2. Does the visual communicate the intended core message at first inspection?
+3. Is the reading order unambiguous?
+4. Does narration explain relationships that the image cannot communicate alone?
+5. Does narration avoid redundant visual description?
+6. Are all claims, examples and terms consistent?
+7. Are uncertainty, limitations and human responsibilities preserved?
+8. Is any essential teaching point present in only one channel when it needs both?
+9. Is the image legible and accessible at phone and print sizes?
+10. Has the artwork introduced unsupported detail or a misleading simplification?
+
+A failure requires revision. Do not treat the generated image as authoritative merely because it looks polished.
+
+## 6. Reusable production artefacts
+
+Use the following text templates as the standard. They can later be converted into repository templates or lightweight automation. Do not create a separate file for each template until the repository implementation pass determines the minimum useful structure.
+
+### Template A — Topic and narration blueprint
+
+```markdown
+# [WAI-ID] — [Topic title]
+
+Status: Candidate / Draft / In review / Text approved
+Module:
+Learner need:
+Learning outcome:
+Prerequisites:
+Related topics:
+
+## Core message
+[One sentence.]
+
+## Scope and boundaries
+[What this note explains; what belongs elsewhere.]
+
+## Narration
+### [Natural heading]
+[First-principles explanation.]
+
+### [Natural heading]
+[Mechanism, relationship or interpretation.]
+
+### In practice
+[Contextualised illustrative example.]
+
+### Important limitation
+[Material uncertainty, risk or human responsibility.]
+
+### Remember
+[Concise takeaway.]
+
+## Practice / reflection
+[Short activity or question, where useful.]
+
+## Evidence and references
+[Traceable sources and qualifications.]
+```
+
+### Template B — Visual teaching plan
+
+```markdown
+# Visual teaching plan — [WAI-ID]
+
+Central visual message:
+What the learner should understand at a glance:
+Chosen visual form and why:
+Main reading path:
+Essential elements:
+Relationships / sequence / boundaries:
+Example shown:
+What must not be implied:
+Density and legibility considerations:
+Accessibility / non-colour cues:
+One composition or sequence — rationale:
+Visual-to-narration map:
+```
+
+### Template C — Artwork-ready brief
+
+```markdown
+# Artwork brief — [WAI-ID]
+
+Purpose:
+Approved title and topic label:
+Learning outcome:
+Central message:
+Approved visual form:
+Composition and reading order:
+Main objects / people / panels:
+Exact labels and spelling:
+Required relationships / arrows / boundaries:
+Example details:
+What to emphasise:
+What to avoid or not imply:
+Visual style reference:
+Colour and line guidance:
+Legibility requirements:
+Aspect ratio:
+Alt-text intent:
+Approved source narration/version:
+Acceptance criteria:
+```
+
+The brief must be self-contained and unambiguous. It must not ask the image model to invent factual content, write long explanatory paragraphs or decide unresolved instructional questions. Exact wording for critical labels should be supplied and checked.
+
+### Template D — Artwork–narration alignment review
+
+```markdown
+# Alignment review — [WAI-ID]
+
+Artwork version:
+Narration version:
+Visual-to-narration map version:
+
+[ ] Core message matches.
+[ ] Labels and terminology match.
+[ ] Relationships, arrows and sequence are accurate.
+[ ] Examples match the narration.
+[ ] No unsupported claim or invented detail.
+[ ] Limitations and human boundaries are preserved.
+[ ] Reading order is clear.
+[ ] No avoidable duplication.
+[ ] Phone and print legibility checked.
+[ ] Accessibility and text alternative checked.
+
+Defects:
+Required changes:
+Reviewer decision: Approved / Revise / Reject
+```
+
+## 7. Artwork generation prompt architecture
+
+Use a structured prompt assembled from approved information rather than an improvised descriptive paragraph.
+
+Recommended prompt order:
+
+1. **Task and teaching purpose:** state that the output is a hand-drawn educational learning-note artwork, not a generic infographic or presentation slide.
+2. **Approved concept:** provide the exact core message and learning outcome.
+3. **Composition:** define visual form, hierarchy, reading direction and panel relationships.
+4. **Content:** list exact objects, stages, labels, examples and boundaries.
+5. **Visual style:** warm paper, pencil and fineliner character, restrained pastels, consistent hand lettering and the approved reference language.
+6. **Legibility:** specify concise exact text, clear lettering, adequate spacing, strong contrast and mobile readability.
+7. **Accuracy constraints:** no invented facts, extra labels, unsupported claims, altered sequence or misleading arrows.
+8. **Exclusions:** no decorative clutter, stock-photo realism, glossy 3D icons, corporate dashboard aesthetic, excessive callout boxes, tiny paragraphs or unnecessary gradients.
+9. **Output requirements:** landscape 16:9 unless the approved brief states otherwise; no cropping of important content; all elements within the composition.
+10. **Reference instructions:** use the author-approved reference artwork when supplied; preserve the established visual language while varying composition according to the teaching need.
+
+Prompt wording should not substitute for a complete visual brief. The artwork-ready brief is the source of truth. A prompt can be generated from it after approval.
+
+## 8. Visual reference and consistency governance
+
+Before the artwork batch begins, establish a small, curated reference set from author-approved artwork. Each reference should have a stated purpose (e.g. lettering, composition, line quality, palette or overall finish). Do not treat every previously generated image as equally authoritative.
+
+When reviewing a candidate:
+- compare it with the relevant approved reference, not merely with the prompt;
+- assess teaching quality separately from stylistic similarity;
+- identify whether deviations are purposeful or accidental;
+- preserve strong concept-specific composition where it improves learning;
+- do not force visual sameness at the cost of clarity.
+
+A prompt remaining unchanged does not guarantee consistent results. Reference selection, composition specification, exact text control and post-generation inspection are all required.
+
+## 9. Accessibility and cross-context standards
+
+Every note must:
+- use legible text and adequate contrast;
+- avoid relying on colour alone;
+- provide meaningful alt text or an equivalent text description;
+- retain essential teaching content in narration, not only in the image;
+- work at phone size and in print;
+- avoid assuming every learner has a laptop, high-speed connection, paid AI subscription or workplace account;
+- use inclusive examples across roles, regions and resource conditions;
+- explain culturally specific examples where needed;
+- avoid portraying AI as universally available, accurate or appropriate.
+
+For image-generated text, manually inspect every word, number, arrow and label. Do not accept garbled lettering or ask the reader to infer the intended spelling.
+
+## 10. Roles and approval responsibilities
+
+| Role | Primary responsibility |
+|---|---|
+| Author / learning architect | Learner need, sequence, teaching intent and final editorial approval |
+| Subject-matter reviewer | Technical accuracy, evidence, limitations and domain nuance |
+| Beginner educator / instructional designer | Comprehension, cognitive load, prerequisites and practice |
+| Visual storytelling director | Composition, visual hierarchy, visual grammar and teaching effectiveness |
+| Editorial reviewer | Plain language, terminology, spelling and consistency |
+| Accessibility reviewer | Legibility, contrast, reading order and text alternatives |
+| Integration reviewer | Asset integrity, metadata, page rendering, links and navigation |
+
+One person may perform multiple roles, but the review questions should remain distinct. A visually attractive image does not pass the subject-matter audit; technically accurate narration does not automatically pass the beginner audit.
+
+## 11. Quality gates and scoring approach
+
+Use **Pass / Revise / Fail** for each mandatory criterion. Do not hide a critical defect inside an average score.
+
+### Narration gate
+- outcome and boundaries are clear;
+- explanation is correct and complete;
+- terms are introduced appropriately;
+- example is plausible and useful;
+- limitations and human responsibilities are accurate;
+- language is accessible;
+- no unsupported claims or avoidable repetition.
+
+### Visual plan gate
+- one dominant teaching purpose;
+- selected form suits the concept;
+- reading order and relationships are clear;
+- all essential visual elements are specified;
+- density and splitting are justified;
+- visual-to-narration map is complete;
+- accessibility is considered.
+
+### Artwork gate (later)
+- faithful to approved brief and references;
+- technically accurate and conceptually honest;
+- legible, correctly spelled and uncropped;
+- clear hierarchy and composition;
+- no decorative clutter or invented detail;
+- coherent visual identity without forced sameness.
+
+### Combined-note gate (later)
+- image and narration reinforce one another;
+- no contradictions or missing critical explanation;
+- beginner can understand and transfer the concept;
+- practical and responsible-use implications are clear;
+- accessible and functional in the reader page.
+
+Critical defects—incorrect concepts, misleading relationships, unsafe advice, unsupported claims, illegible essential text or broken learning dependencies—are automatic revision/rejection triggers.
+
+## 12. Production efficiency and change control
+
+To minimise artwork cost:
+- complete and approve narration before creating a final visual plan;
+- review topic boundaries and cross-topic redundancy before artwork briefs are frozen;
+- test the visual logic using text descriptions or rough, non-generative sketches;
+- generate only from approved briefs;
+- batch work with a consistent reference set;
+- maintain exact labels separately for manual proofreading;
+- record artwork and narration versions and why revisions were made;
+- avoid regeneration for purely subjective micro-adjustments that do not materially improve learning;
+- never accept an image with defective text or misleading teaching to save cost.
+
+If narration changes materially after an artwork brief is approved, update the visual-to-narration map and brief before generation. If narration changes after artwork exists, assess whether the visual is affected and rerun alignment review.
+
+## 13. Decisions established by Pass 06
+
+The following are the working standards:
+- narration is independently sufficient; artwork is complementary and explanatory;
+- simple international English, first-principles explanation and concrete examples are mandatory;
+- no rigid word count; completeness determines length;
+- one dominant learning purpose per composition;
+- consistent visual identity, flexible concept-led composition;
+- landscape 16:9 remains the default;
+- warm paper, pencil, fineliner and restrained pastel direction continues;
+- visual grammar and reading-order conventions are documented;
+- every note needs a visual teaching plan and visual-to-narration map;
+- artwork briefs contain exact labels and explicit accuracy constraints;
+- author-approved reference artwork will govern visual consistency;
+- all generated text, arrows, relationships and details require inspection;
+- separate narration, visual-plan, artwork and combined-note gates apply;
+- artwork generation remains deferred until the approved content set and artwork-ready briefs are final.
+
+### Decisions deliberately left open
+
+- exact typefaces / hand-lettering specification;
+- exact palette and named colour values;
+- final title-box and topic-tag design;
+- recurring character system;
+- precise page margin and grid measurements;
+- final reference-artwork set;
+- whether each individual topic uses one composition or a sequence;
+- final reader-page layout and print specifications.
+
+These should be decided through Pass 07 and controlled prototype evaluation, not guessed now.
+
+## 14. Next recommended passes
+
+1. **Pass 07 — Publishing Platform, Reader Experience and Repository Architecture:** define the minimum viable reader experience, navigation, responsive presentation, metadata and source-of-truth file model while preserving a minimal repository.
+2. **Pass 08 — Content Production Workflow and Governance:** establish the operational templates, review records, status transitions, approval controls, batch management and change history.
+3. **Pass 09 — Representative Topic Selection and Text-First Prototype Briefs:** develop varied topic narrations and visual plans using this design system. Review and refine the system through text-only and low-cost layout tests. Do not generate artwork.
+4. **Later artwork phase:** only after curriculum and content are final, approve the reference set and artwork briefs, then generate and audit images in controlled batches.
+
+---
+
+**Pass 06 conclusion:** The project now has a reusable narration standard, visual design language, visual grammar, mapping method, prompt architecture, reference governance and quality gates. It is ready to move into reader-platform and production-governance design without generating artwork.

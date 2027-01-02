@@ -45,3 +45,12 @@ The repository root remains intentionally minimal: README.md, PROJECT.md, RESEAR
 - Publishing platform: recommended, pending technical proof.
 - Artwork generation: deferred until content and artwork-ready briefs are final.
 - Website implementation and pilot publication: not yet started.
+
+
+## Content production governance and artwork readiness
+
+Pass 08 establishes a gated workflow from topic authorisation through narration, independent reviews, visual planning, artwork generation, alignment, reader integration and release. Content, artwork and publication statuses are separate; final approval remains human.
+
+**Artwork readiness:** controlled experiments can begin once a small representative set has approved narration, visual plans/maps and complete artwork-ready briefs. A reusable reference set and cross-account prompt package must then be reviewed and approved before production batches. The whole 44-topic inventory does not need to be complete first. Artwork generation has not yet been authorised for production.
+
+The workflow is designed to support generation from another account: approved briefs and actual reference images travel with the prompt package; candidates return to this repository for review. See [Pass 08 in RESEARCH.md](RESEARCH.md#pass-08--content-production-workflow-and-governance) for the complete governance model and the reuse principles intended for the Data & AI Visual Handbook.

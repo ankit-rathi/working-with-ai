@@ -223,3 +223,31 @@ Artwork status: Not planned → Visual plan drafted → Visual plan approved →
 The collection of VLNs is the source of truth. The reader website is the living publication surface. The workbook is compiled later as a curated and versioned learning experience, after the notes, dependencies, teaching depth and reader experience have been tested. Dated tool demonstrations and rapidly changing material belong in Field Notes or dated companion content, linked to evergreen notes rather than duplicated.
 
 Pass 05 establishes the VLN architecture. Pass 06 will define the detailed artwork and narration design system; Pass 07 the reader platform and repository; Pass 08 the production governance. Artwork remains deferred until content and visual briefs are approved.
+
+
+## 14. Artwork and narration design system (Pass 06)
+
+The narration is the complete teaching foundation; artwork is the complementary visual teaching instrument. The combined note must teach accurately without contradiction or unnecessary duplication.
+
+### Narration
+Use simple international English, first-principles explanation, concrete and clearly identified examples, defined terminology, and explicit relevant limitations and human responsibilities. A flexible sequence is orient → explain → interpret → apply → qualify → retain. Do not enforce fixed headings or word counts. The earlier 200–500-word range is a planning estimate only; completeness and beginner comprehension determine length. Narration must independently teach the topic without relying on the image to fill conceptual gaps.
+
+### Artwork
+The working style is an illustrated learning journal: landscape 16:9 by default, warm paper, pencil and fineliner character, restrained pastels, legible hand lettering and clear hierarchy. Maintain consistent visual grammar and quality, but vary composition to suit the concept. Each composition has one dominant teaching purpose, a clear reading path and only purposeful elements. Use visual devices (arrows, boundaries, panels, loops, branches, callouts and scenes) accurately; colour must never be the sole carrier of meaning. Do not force recurring characters, identical layouts or page density.
+
+### Visual planning and alignment
+Every note requires a visual teaching plan and visual-to-narration map before artwork generation. Select a diagram or visual form based on the learning objective, not habit. The map links each visual region to what it shows, what it teaches, the supporting narration and any text-only nuance. Exact labels and critical wording must be supplied in the artwork brief. After generation, conduct a mandatory alignment audit for conceptual accuracy, labels, sequence, examples, limitations, reading order, legibility, accessibility and unsupported additions. Revise the text and image together when a material mismatch is found.
+
+### Reusable artefacts and governance
+Pass 06 establishes reusable templates for:
+- topic and narration blueprint;
+- visual teaching plan;
+- artwork-ready brief;
+- artwork–narration alignment review.
+
+Artwork prompts are assembled from approved briefs; prompts do not replace instructional design. Use a small author-approved reference set with stated purposes (lettering, composition, palette, line quality or overall finish). A consistent prompt does not guarantee consistent artwork, so inspect actual outputs.
+
+### Quality and cost controls
+Narration, visual plan, artwork and combined note have distinct review gates. Critical defects cannot be averaged away: incorrect concepts, misleading relationships, unsafe advice, unsupported claims, illegible essential text or broken learning dependencies require revision or rejection. Use Pass / Revise / Fail for mandatory checks. Artwork generation is deferred until the relevant content and artwork-ready briefs are final and approved. Text descriptions and non-generative rough layouts may test visual logic in advance. Generate only approved briefs in controlled batches; manually proofread all generated text and record versions and material revisions.
+
+Exact typography, palette values, title-box treatment, recurring characters, final reference set and print grid remain open for reader-platform and prototype validation; they are not prematurely locked by Pass 06.

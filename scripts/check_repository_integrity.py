@@ -115,7 +115,7 @@ def check_pages():
     topics = set()
     if (ROOT / "topics").exists():
         for topic_file in (ROOT / "topics").glob("WAI-*.md"):
-            topic_match = re.match(r"(WAI-\\d{3})-", topic_file.name)
+            topic_match = re.match(r"(WAI-\d{3})-", topic_file.name)
             if topic_match:
                 topics.add(topic_match.group(1))
     if not pages_dir.exists():

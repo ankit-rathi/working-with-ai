@@ -29,3 +29,19 @@ The repository is intentionally kept small. Keep durable project guidance in PRO
 
 ## Licence
 The repository is public, but no content reuse licence has been selected. Public visibility does not itself grant permission to reuse project content.
+
+
+## Publishing platform and reader experience
+
+Pass 07 recommends a static reader generated from repository-held Markdown, with GitHub Pages + Jekyll as the initial route subject to a technical proof. The VLN remains the source learning object; the website is a presentation and navigation layer. The proposed reader includes Home, Start Here, module indexes and individual note pages with prominent artwork, complete narration, practical context, safeguards, sources and learning navigation.
+
+The repository root remains intentionally minimal: README.md, PROJECT.md, RESEARCH.md and .gitignore. Production directories will be added only after the platform proof and reader prototype. No website has yet been implemented. See [Pass 07 in RESEARCH.md](RESEARCH.md#pass-07--publishing-platform-reader-experience-and-repository-architecture) and [Publishing platform and reader architecture in PROJECT.md](PROJECT.md#15-publishing-platform-and-reader-architecture-pass-07).
+
+## Current project status
+
+- Passes 01–07: completed as planning and architecture work.
+- Eight-module curriculum and 44-topic inventory: working baseline, not final publication commitment.
+- Visual Learning Note architecture and design system: established.
+- Publishing platform: recommended, pending technical proof.
+- Artwork generation: deferred until content and artwork-ready briefs are final.
+- Website implementation and pilot publication: not yet started.

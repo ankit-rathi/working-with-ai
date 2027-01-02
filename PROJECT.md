@@ -119,15 +119,15 @@ Lifecycle: **Proposed → Blueprint → In production → Reviewed → Published
 
 Production sequence:
 1. Research and evidence capture.
-2. Topic proposal and learner need.
-3. Blueprint and learning outcomes.
+2. Topic proposal, learner need and observable outcome.
+3. Complete narration and worked example.
 4. Architecture review: prerequisites, sequence, gaps and redundancy.
-5. Subject-matter accuracy review.
-6. Beginner-comprehension review.
-7. Artwork brief and production after blueprint approval.
-8. Visual teaching, legibility and accessibility audit.
-9. Integration and link/asset/reference validation.
-10. Publication with version, status, review date and change history.
+5. Subject-matter accuracy and beginner-comprehension reviews.
+6. Text approval and visual teaching plan, including a visual-to-narration map.
+7. Finalise and approve artwork-ready briefs; defer all artwork generation until the content set and briefs are final.
+8. Generate artwork in controlled batches.
+9. Audit visual teaching, legibility, accessibility and artwork–narration alignment.
+10. Validate integration, links, assets and references; publish with version, status, review date and change history.
 
 Do not mark content published until required reviews and validation are complete. Record unresolved issues. AI assistance is not human editorial approval.
 
@@ -179,3 +179,47 @@ Public repository visibility does not itself grant permission to reuse project c
 6. Field Notes, then the Transformation Library.
 
 The curriculum structure must follow research and learner needs; do not lock the nine-part hypothesis prematurely.
+
+
+## 13. Visual Learning Note publishing architecture
+
+### Core publishing unit
+
+The core learning and publishing unit is the **Visual Learning Note (VLN)**: a self-contained beginner learning experience combining a principal visual teaching composition (or a justified sequence), concise but complete narration, a practical connection, relevant limitations and a clear takeaway.
+
+Separate five objects:
+1. **Topic / learning unit:** bounded learner need, outcome, prerequisites and WAI ID.
+2. **Visual Learning Note:** complete approved instructional content and visual teaching plan.
+3. **Artwork asset or sequence:** visual expression of the approved plan; not the whole lesson by itself.
+4. **Reader page:** accessible web presentation combining artwork and narration with navigation.
+5. **Workbook edition:** curated, sequenced and versioned compilation of approved notes and exercises.
+
+### Artwork generation is deliberately last
+
+No artwork will be generated during curriculum design, topic blueprinting, narration drafting or text review. First finalise topic boundaries, learning outcomes, dependencies, complete narration, examples, limitations, references and visual teaching plans. Then approve and freeze artwork-ready briefs. Generate artwork only after the relevant content set and briefs are finalised, in controlled batches.
+
+Visual intent must nevertheless be designed from the beginning. Each note needs a visual teaching purpose, proposed structure, essential elements and relationships, reading order, composition/density plan, artwork-count rationale and a visual-to-narration map. These are text/design artefacts, not generated images.
+
+After generation, a mandatory alignment audit checks that the artwork and narration agree on concepts, terminology, sequence, examples, claims and human boundaries. If the artwork reveals a teaching gap, revise and re-review both; never preserve a misleading visual merely to avoid regeneration.
+
+### Narration standard
+
+Narration must independently explain the complete topic in simple international English, while avoiding word-for-word repetition of the artwork. It should interpret the central idea, explain nuance that cannot be shown efficiently, connect the idea to work and communicate relevant limitations. A provisional 200–500-word planning range may help, but there is no fixed word count. Completeness and clarity determine length.
+
+### Visual and topic splitting
+
+Default to one principal visual composition per learning note. A coherent composition may contain multiple panels. Use a linked sequence when a single visual would be overcrowded or illegible and the sequence supports one learning progression. Create separate topic notes when learner outcomes, prerequisites or conceptual boundaries are genuinely distinct. Do not split or compress content merely to meet page or image quotas.
+
+### Lifecycle and status
+
+Content status: Candidate → Briefed → Narration drafted → Architecture reviewed → SME reviewed → Beginner reviewed → Text approved → Published → Needs review → Superseded.
+
+Artwork status: Not planned → Visual plan drafted → Visual plan approved → Queued → Generated → Alignment review → Approved → Superseded.
+
+“Text approved — artwork pending” is a valid intermediate state, but it is not a complete illustrated publication. Publish only after required content, artwork, alignment, accessibility and integration checks pass.
+
+### Workbook relationship
+
+The collection of VLNs is the source of truth. The reader website is the living publication surface. The workbook is compiled later as a curated and versioned learning experience, after the notes, dependencies, teaching depth and reader experience have been tested. Dated tool demonstrations and rapidly changing material belong in Field Notes or dated companion content, linked to evergreen notes rather than duplicated.
+
+Pass 05 establishes the VLN architecture. Pass 06 will define the detailed artwork and narration design system; Pass 07 the reader platform and repository; Pass 08 the production governance. Artwork remains deferred until content and visual briefs are approved.

@@ -55,6 +55,10 @@ Content, artwork and publication have separate readiness states. A draft or revi
 
 The mature production practices of [The Visual Handbook of Data & AI](https://github.com/ankit-rathi/data-ai-visual-handbook) inform this project's source-of-truth model, narration standard, visual reference control, cross-account hand-off, asset preservation and review rubric. Its curriculum, brand, DNAI identifiers, visual master, palette and illustration identity are not copied.
 
+## Repository integrity
+
+Run the standard-library checks with `python scripts/check_repository_integrity.py`. GitHub Actions runs the same checks on pushes and pull requests. These checks validate structural consistency; they do not certify conceptual accuracy, beginner comprehension or artwork quality. See [Repository Integrity Checks](REPOSITORY_INTEGRITY_CHECKS.md).
+
 ## Licence
 
 The repository is public, but no content reuse licence has been selected. Public visibility does not itself grant permission to reuse project content.

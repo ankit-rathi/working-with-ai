@@ -112,7 +112,12 @@ def check_asset_hygiene():
 
 def check_pages():
     pages_dir = ROOT / "pages"
-    topics = {p.stem.split("-", 1)[0] for p in (ROOT / "topics").glob("WAI-*.md")} if (ROOT / "topics").exists() else set()
+    topics = set()
+    if (ROOT / "topics").exists():
+        for topic_file in (ROOT / "topics").glob("WAI-*.md"):
+            topic_match = re.match(r"(WAI-\\d{3})-", topic_file.name)
+            if topic_match:
+                topics.add(topic_match.group(1))
     if not pages_dir.exists():
         return
     for path in pages_dir.glob("WAI-*.md"):

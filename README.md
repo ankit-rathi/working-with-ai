@@ -39,11 +39,12 @@ The repository root remains intentionally minimal: README.md, PROJECT.md, RESEAR
 
 ## Current project status
 
-- Passes 01–07: completed as planning and architecture work.
+- Passes 01–09: completed as planning, architecture and text-first prototype development.
 - Eight-module curriculum and 44-topic inventory: working baseline, not final publication commitment.
 - Visual Learning Note architecture and design system: established.
+- Pass 09: seven representative topic prototypes drafted with narration, visual plans, visual-to-narration maps and artwork-brief drafts; author and independent reviews pending.
 - Publishing platform: recommended, pending technical proof.
-- Artwork generation: deferred until content and artwork-ready briefs are final.
+- Artwork generation: no production artwork authorised. Controlled experiments may begin only after author approval of selected narration, visual plans, exact labels and frozen briefs.
 - Website implementation and pilot publication: not yet started.
 
 
@@ -53,4 +54,4 @@ Pass 08 establishes a gated workflow from topic authorisation through narration,
 
 **Artwork readiness:** controlled experiments can begin once a small representative set has approved narration, visual plans/maps and complete artwork-ready briefs. A reusable reference set and cross-account prompt package must then be reviewed and approved before production batches. The whole 44-topic inventory does not need to be complete first. Artwork generation has not yet been authorised for production.
 
-The workflow is designed to support generation from another account: approved briefs and actual reference images travel with the prompt package; candidates return to this repository for review. See [Pass 08 in RESEARCH.md](RESEARCH.md#pass-08--content-production-workflow-and-governance) for the complete governance model and the reuse principles intended for the Data & AI Visual Handbook.
+The workflow is designed to support generation from another account: approved briefs and actual reference images travel with the prompt package; candidates return to this repository for review. Pass 09 selected WAI-004, WAI-008, WAI-011, WAI-017, WAI-024, WAI-029 and WAI-034 as the text-first prototype set. These drafts are not yet author-approved or publishable. See [Pass 08](RESEARCH.md#pass-08--content-production-workflow-and-governance) and [Pass 09](RESEARCH.md#pass-09--representative-topic-selection-and-text-first-prototype-development) in RESEARCH.md for the governance and complete prototype package.

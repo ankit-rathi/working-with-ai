@@ -251,3 +251,47 @@ Artwork prompts are assembled from approved briefs; prompts do not replace instr
 Narration, visual plan, artwork and combined note have distinct review gates. Critical defects cannot be averaged away: incorrect concepts, misleading relationships, unsafe advice, unsupported claims, illegible essential text or broken learning dependencies require revision or rejection. Use Pass / Revise / Fail for mandatory checks. Artwork generation is deferred until the relevant content and artwork-ready briefs are final and approved. Text descriptions and non-generative rough layouts may test visual logic in advance. Generate only approved briefs in controlled batches; manually proofread all generated text and record versions and material revisions.
 
 Exact typography, palette values, title-box treatment, recurring characters, final reference set and print grid remain open for reader-platform and prototype validation; they are not prematurely locked by Pass 06.
+
+
+## 15. Publishing platform and reader architecture (Pass 07)
+
+The Visual Learning Note (VLN) remains the canonical learning object. The repository is the source of truth; the website is a generated reader and discovery surface; a workbook is a later curated release derived from approved notes.
+
+### Platform recommendation
+
+The working recommendation is **GitHub Pages with Jekyll**, subject to a technical proof before implementation. Use repository-held Markdown with YAML front matter, a Jekyll topic collection, reusable layouts and separately stored artwork assets. This provides a portable, low-maintenance static publication without a database or custom application backend. Reassess before content migration if the proof exposes material limitations.
+
+Do not begin with a custom application, headless CMS, accounts, comments, LMS, personal dashboards or complex analytics.
+
+### Reader experience
+
+Minimum site areas: Home, Start Here, module indexes, individual VLN pages, About/editorial approach and a simple release/change history. Field Notes and the Work Transformation Library remain later products.
+
+A VLN page should present breadcrumb, title/WAI ID/module, learning outcome, principal artwork, complete narration, practical example, relevant limitation/responsible-use checkpoint, optional practice, sources/review metadata and previous/next/module/related navigation. Artwork must be prominent but must not contain the only explanation. Default to a clear vertical reading sequence; test any side-by-side desktop treatment.
+
+Design mobile-first, support keyboard and screen-reader use, provide meaningful alt text and text equivalents, avoid colour-only meaning, keep pages usable on modest connections and provide readable print output. Target WCAG 2.2 AA as a test benchmark, not a certification claim.
+
+### Content and repository model
+
+Keep the current four root files: README.md, PROJECT.md, RESEARCH.md and .gitignore. When implementation starts, add only required Jekyll files and directories. The proposed target uses _topics/ for canonical note Markdown, assets/artwork/ for approved images, _layouts/ and _includes/ for presentation, _data/ only for genuinely shared module metadata, pages/ for site-level pages and .github/workflows/ only if a deployment workflow is required.
+
+Each note uses a stable WAI ID, title, module, sequence, explicit public status, content version, artwork path/version, outcome, prerequisites, related topics and review date. The note Markdown is the source of truth; layouts control presentation; README is navigation rather than a duplicate topic database. Stable IDs are never reassigned. Published URLs should remain stable or receive permanent redirects.
+
+Only explicitly published notes enter public indexes, navigation, search and sitemap. A text-approved note with artwork pending is not silently presented as a completed illustrated note. A text-only release requires an explicit author decision and clear labelling.
+
+### Release and governance
+
+Pilot with a small representative set before migrating the full candidate inventory. Note publication requires approved narration, validated dependencies, checked sources, approved visual plan/map, approved artwork where required, alignment and accessibility checks, valid metadata/navigation and recorded editorial approval.
+
+Use project release versions and note/artwork versions. Keep a material change history. Do not introduce accounts or personal tracking in the first release. If analytics are later justified, define the learning question first and collect only proportionate aggregate data.
+
+### Implementation order
+
+1. Prove Jekyll collection, front matter, asset paths and GitHub Pages deployment.
+2. Prototype home, module and note pages with placeholder/text-only content.
+3. Test phone, desktop, print, keyboard, screen reader and beginner comprehension.
+4. Freeze minimum UI conventions.
+5. Add only required production directories and migrate approved notes.
+6. Publish a labelled pilot, evaluate feedback and expand deliberately.
+
+Pass 07 is an architecture recommendation; no website has been implemented and no artwork has been generated. See RESEARCH.md for the detailed reader specification, metadata, target structure, acceptance criteria and open decisions.

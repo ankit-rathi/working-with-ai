@@ -340,3 +340,40 @@ The set tests different learning purposes, visual forms and work contexts across
 **Next gate:** Author approval of selected narration and visual plans; revise and record versions; conduct appropriate independent review; freeze exact labels and briefs. Then begin controlled visual experiments with two or three contrasting topics, initially WAI-004, WAI-008 and WAI-024. Approve the reference-artwork set and reusable cross-account prompt package before any production batch.
 
 See [Pass 09 in RESEARCH.md](RESEARCH.md#pass-09--representative-topic-selection-and-text-first-prototype-development) for the selection rationale, complete drafts, visual maps, artwork-brief drafts, review findings and readiness decision.
+
+## 18. Production-system practices adapted from From Data To Decisions (Pass 10)
+
+Working with AI adopts the mature editorial and production controls from Part 1 of The Visual Handbook of Data & AI while preserving its own work-first curriculum, brand, audience and visual identity.
+
+### Reusable operating principles
+
+- Keep one canonical source for each content object; do not maintain competing approved copies.
+- Maintain one live development roadmap. Historical pass reports preserve evidence and decisions but do not become a second current-status dashboard.
+- Separate curriculum, topic blueprint, narration, selected artwork and reader page.
+- Separate editorial readiness, artwork readiness and publication readiness.
+- Use explicit draft, reviewed, author-approved, integrated and published states.
+- After a reference lock, require the actual approved master image to be attached to the generator; a URL or written description is not image-reference evidence.
+- Keep candidates separate from selected assets. Preserve approved versions and record provenance.
+- Review candidates at full resolution, normal reading size and thumbnail; assess teaching accuracy separately from visual consistency.
+- Automate structural repository checks without treating a passing script as proof of teaching accuracy or visual quality.
+- Make cross-account hand-off packages portable and independent of chat memory.
+
+### Adapt rather than copy
+
+Do not copy the Data & AI handbook's DNAI identifiers, brand-only artwork identity, visual master, palette, illustration conventions, nine-Part structure or print assumptions.
+
+Working with AI retains WAI-001–WAI-044, its eight-module working curriculum, work-first/global examples, 16:9 working default and its own visual identity to be established through controlled experiments. The 200–500-word narration range remains a planning estimate, not a quota. Task briefs, inputs, outputs, checks, decisions, handoffs, exceptions and fallback routes remain central to its teaching.
+
+### Repository authority
+
+- PROJECT.md: project charter and enduring standards.
+- KNOWLEDGE_ARCHITECTURE.md: canonical curriculum, topic order and prerequisite policy.
+- topics/WAI-NNN-*.md: canonical topic scope, draft narration and visual intent.
+- pages/: reader-facing copy only after approval and integration.
+- assets/: selected author-approved artwork only.
+- BOOK_DEVELOPMENT_ROADMAP.md: single live status source.
+- PILOT_PLAN.md: prototype scope and learner-testing evidence plan.
+- RESEARCH.md and pilot/: historical evidence, not current status.
+- VISUAL_PRODUCTION_PLAN.md, VISUAL_REFERENCE_STANDARD.md, VISUAL_ACCEPTANCE_RUBRIC.md and VISUAL_GENERATION_SESSION_KIT.md: production controls.
+
+A file's presence does not imply approval. Only explicit author approval changes an artefact to author-approved.

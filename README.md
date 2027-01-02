@@ -28,6 +28,9 @@ A global, open-access learning project by Ankit Rathi.
 | VISUAL_REFERENCE_STANDARD.md | Author-approved visual master and reference policy |
 | VISUAL_ACCEPTANCE_RUBRIC.md | Candidate evidence, blockers and review decisions |
 | VISUAL_GENERATION_SESSION_KIT.md | Cross-account generation procedure |
+| PILOT_PLAN.md | Prototype scope and learner-testing plan |
+| templates/ | Reusable topic, visual prompt and review templates |
+| CONTEXT_HANDOFF.md | Portable operating instructions for a fresh session |
 | assets/ | Selected author-approved artwork only |
 | pages/ | Integrated reader pages only |
 | BOOK_DEVELOPMENT_ROADMAP.md | One current status and next action |
